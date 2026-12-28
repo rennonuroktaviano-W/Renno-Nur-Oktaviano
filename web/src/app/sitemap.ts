@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/config";
+import { joinUrl } from "@/utils/join-url";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: siteConfig.url }];
+  return ["", "profil", "proyek", "kontak"].map((path) => ({
+    url: joinUrl(siteConfig.url, path),
+  }));
 }

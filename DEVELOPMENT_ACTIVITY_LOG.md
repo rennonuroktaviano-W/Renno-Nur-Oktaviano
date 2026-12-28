@@ -78,3 +78,49 @@
 - Dicatat pada pembaruan log berikutnya, karena log ini ikut dalam commit penghapusan.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Website portofolio (beranda, profil, proyek, kontak)
+
+**Ringkasan:** Membuat website portofolio bertema peta subway New York dengan animasi di semua halaman.
+
+#### Fixed
+- [x] Memperbaiki tinggi hero agar muat dalam satu layar.
+- [x] Memperbaiki halaman yang sedikit lebih lebar dari layar HP.
+
+#### Add
+- [x] Menambahkan beranda dengan tiga proyek pilihan dan daftar teknologi.
+- [x] Menambahkan halaman profil.
+- [x] Menambahkan halaman proyek berisi lima proyek dari GitHub.
+- [x] Menambahkan halaman kontak dengan tombol salin email.
+- [x] Menambahkan halaman 404.
+- [x] Menambahkan pustaka animasi Motion.
+
+#### UI Update
+- [x] Membuat animasi jalur dan kereta pada hero.
+- [x] Membuat huruf nama yang berubah lebar mengikuti kursor.
+- [x] Membuat papan huruf berputar untuk peran dan teknologi.
+- [x] Membuat panel proyek bertumpuk dengan garis stasiun yang tergambar.
+- [x] Membuat pintu kereta yang terbuka mengikuti scroll.
+- [x] Membuat transisi tiga jalur saat berpindah halaman.
+- [x] Menyesuaikan tampilan untuk ukuran HP.
+
+#### Logic Update
+- [x] Membuat filter proyek web dan mobile.
+- [x] Mematikan animasi jika pengguna memilih pengurangan gerakan di perangkatnya.
+- [x] Menambahkan semua halaman ke `sitemap.xml`.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menghapus aplikasi Flutter dari project (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

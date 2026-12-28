@@ -1,6 +1,8 @@
 # Porto Web
 
-Aplikasi Next.js dengan TypeScript, App Router, dan Tailwind CSS.
+Website portofolio Renno Nur Oktaviano. Dibuat dengan Next.js, TypeScript, Tailwind CSS, dan Motion untuk animasi.
+
+Data proyek ada di `src/lib/projects.ts`, sedangkan nama, email, dan media sosial ada di `src/lib/config.ts`.
 
 ```bash
 npm install

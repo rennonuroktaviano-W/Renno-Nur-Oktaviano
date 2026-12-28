@@ -1,6 +1,6 @@
 # Porto
 
-Aplikasi web Porto berbasis Next.js. Tujuan produk dan backend belum ditentukan; repository ini adalah fondasi awal yang siap dikembangkan.
+Website portofolio Renno Nur Oktaviano dengan halaman profil, proyek, dan kontak.
 
 ## Struktur
 
@@ -11,7 +11,7 @@ docs/  Panduan pengembangan
 
 ## Teknologi
 
-Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, dan ESLint.
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Motion, dan ESLint.
 
 ## Menjalankan
 
