@@ -45,3 +45,36 @@
 - Menambahkan aplikasi mobile Flutter
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Struktur project
+
+**Ringkasan:** Menghapus aplikasi Flutter agar project hanya memakai Next.js.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- Tidak ada perubahan pada bagian ini.
+
+#### UI Update
+- [x] Menghapus tampilan aplikasi mobile.
+
+#### Logic Update
+- [x] Menghapus kode aplikasi Flutter di folder `flutter/`.
+- [x] Menyesuaikan `README.md` untuk project Next.js.
+- [x] Menyesuaikan `docs/README.md` untuk project Next.js.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [x] Menghapus API client mobile.
+
+**Commit terkait:**
+- Dicatat pada pembaruan log berikutnya, karena log ini ikut dalam commit penghapusan.
+
+---

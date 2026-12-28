@@ -1,29 +1,21 @@
 # Porto
 
-Monorepo berisi aplikasi web dan mobile Porto. Tujuan produk dan backend belum ditentukan; repository ini adalah fondasi awal yang siap dikembangkan.
+Aplikasi web Porto berbasis Next.js. Tujuan produk dan backend belum ditentukan; repository ini adalah fondasi awal yang siap dikembangkan.
 
 ## Struktur
 
 ```text
-web/      Aplikasi web (Next.js)
-flutter/  Aplikasi mobile Android dan iOS (Flutter)
-docs/     Panduan pengembangan
+web/   Aplikasi web (Next.js)
+docs/  Panduan pengembangan
 ```
 
 ## Teknologi
 
-- Web: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, ESLint.
-- Mobile: Flutter, Dart, Material Design.
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, dan ESLint.
 
-Dependency dikelola terpisah di `web/package.json` dan `flutter/pubspec.yaml`.
+## Menjalankan
 
-## Kebutuhan instalasi
-
-- Node.js dan npm.
-- Flutter dengan Dart 3.13.7 atau lebih baru.
-- Android Studio/Android SDK untuk Android; macOS dan Xcode untuk iOS.
-
-## Menjalankan web
+Membutuhkan Node.js dan npm.
 
 ```bash
 cd web
@@ -31,12 +23,4 @@ npm install
 npm run dev
 ```
 
-## Menjalankan mobile
-
-```bash
-cd flutter
-flutter pub get
-flutter run
-```
-
-Lihat [README web](web/README.md), [README mobile](flutter/README.md), dan [panduan pengembangan](docs/README.md).
+Lihat [README web](web/README.md) dan [panduan pengembangan](docs/README.md).
