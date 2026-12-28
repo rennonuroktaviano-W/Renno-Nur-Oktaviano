@@ -1,0 +1,19 @@
+# Aturan dan instruksi agent (hanya lokal)
+/Aturan AGENT/
+/CLAUDE.md
+Aturan Github.txt
+Prompt Explore AI*
+development_activity_checklist.*
+aturan_github.md
+
+# Environment dan kredensial
+.env
+.env.*
+!.env.example
+
+# Sistem dan editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
