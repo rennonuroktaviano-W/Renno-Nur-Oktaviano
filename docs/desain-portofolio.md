@@ -114,6 +114,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 |---|---|
 | Judul | Huruf melompat masuk dan bergerak saat disentuh |
 | Hero | Kereta lewat, jendela berkedip, awan bergeser, matahari berputar, latar mengikuti kursor |
+| Karakter Renno | Berdiri di kiri laptop, melambai, berkedip, dan melirik kursor |
 | Merpati | Mendarat saat halaman dibuka, menoleh, melompat kecil, melambai saat disentuh kursor, dan berputar di langit saat diklik atau setiap 16 detik |
 | Kartu proyek | Adegan berbeda tiap proyek, dan kartu miring mengikuti kursor |
 | Antarbagian | Tiga pita warna dengan merpati berformasi, berputar, dan berguling mengikuti scroll |

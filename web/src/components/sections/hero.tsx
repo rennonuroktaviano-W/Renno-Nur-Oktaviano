@@ -2,11 +2,19 @@
 
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
+import { Renno } from "@/components/city/renno";
 import { RooftopBird } from "@/components/city/rooftop-bird";
 import { Letters } from "@/components/motion/letters";
 import { useMotionState } from "@/components/motion/motion-provider";
 import { usePauseOffscreen } from "@/hooks/use-pause-offscreen";
 import { siteConfig } from "@/lib/config";
+
+/** Kota dan tembok atap memakai bingkai yang sama supaya selalu sejajar. */
+const city = {
+  viewBox: "0 0 1280 520",
+  preserveAspectRatio: "xMidYMax slice",
+  className: "absolute bottom-0 -left-[2%] h-[66%] w-[104%] pointer-events-none",
+};
 
 export function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -23,13 +31,11 @@ export function Hero() {
   return (
     <section
       ref={ref}
-      className="relative h-[max(100svh,720px)] overflow-hidden bg-orchid lg:max-h-[1000px]"
+      className="roof relative h-[max(100svh,720px)] overflow-hidden bg-orchid lg:max-h-[1000px]"
     >
       <svg
         aria-hidden="true"
-        viewBox="0 0 1280 520"
-        preserveAspectRatio="xMidYMax slice"
-        className="absolute bottom-0 -left-[2%] h-[66%] w-[104%]"
+        {...city}
       >
         <motion.g style={{ y: sun }}>
           <g style={pan(-10)}>
@@ -67,8 +73,6 @@ export function Hero() {
           <path fill="#ff6d4d" d="M0 352h270v54H0zM280 352h270v54H280zM560 352h230q34 0 40 54H560z" />
           <path fill="#efe4ff" d="M18 364h44v20H18zM78 364h44v20H78zM138 364h44v20h-44zM198 364h44v20h-44zM298 364h44v20h-44zM358 364h44v20h-44zM418 364h44v20h-44zM478 364h44v20h-44zM578 364h44v20h-44zM638 364h44v20h-44zM698 364h44v20h-44zM762 364h34q14 4 18 20h-52z" />
         </g>
-        <path fill="#2b0f3a" d="M-30 470h1340v60H-30z" />
-        <path fill="#4a2360" d="M-30 458h1340v18H-30z" />
       </svg>
 
       <div className="gutter pointer-events-none relative z-20 pt-[clamp(28px,5svh,64px)]">
@@ -88,11 +92,17 @@ export function Hero() {
         </div>
       </div>
 
+      <Renno className="absolute z-[2] right-[calc(var(--edge)+var(--unit)*35)] bottom-[calc(max(5.04vw,7.87%)-10px)] w-[calc(var(--unit)*18)]" />
+      {/* Tembok digambar di depan Renno. */}
+      <svg aria-hidden="true" {...city} className={`${city.className} z-[2]`}>
+        <path fill="#2b0f3a" d="M-30 470h1340v60H-30z" />
+        <path fill="#4a2360" d="M-30 458h1340v18H-30z" />
+      </svg>
       <RooftopBird />
       <svg
         aria-hidden="true"
         viewBox="0 0 200 130"
-        className="absolute right-[calc(max(7vw,14px)+clamp(162px,22vw,310px))] bottom-[7%] w-[clamp(96px,13vw,180px)]"
+        className="absolute right-[calc(var(--edge)+var(--unit)*22)] z-[2] bottom-[7%] w-[calc(var(--unit)*13)]"
       >
         <path fill="#ff6d4d" d="M26 8h132q10 0 10 10v92H16V18q0-10 10-10z" />
         <path fill="#2b0f3a" d="M28 20h128v80H28z" />

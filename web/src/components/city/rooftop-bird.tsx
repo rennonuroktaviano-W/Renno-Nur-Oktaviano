@@ -122,6 +122,7 @@ export function RooftopBird() {
     };
   }, [calm, fly, rotate, x, y]);
 
+  // Saat terbang, merpati lewat di belakang Renno.
   const pose = !calm && (stage === "fly" || stage === "arrive") ? "fly" : "stand";
 
   return (
@@ -142,7 +143,7 @@ export function RooftopBird() {
         type="button"
         aria-label="Make the pigeon fly"
         onClick={() => !calm && stage === "idle" && fly()}
-        className="greet absolute right-[max(7vw,14px)] bottom-[7.2%] z-10 w-[clamp(190px,25vw,350px)] cursor-pointer"
+        className={`greet absolute right-(--edge) bottom-[7.2%] ${pose === "fly" ? "z-[1]" : "z-10"} w-[calc(var(--unit)*25)] cursor-pointer`}
       >
         <motion.span style={{ x, y, rotate }} className="block">
           <span

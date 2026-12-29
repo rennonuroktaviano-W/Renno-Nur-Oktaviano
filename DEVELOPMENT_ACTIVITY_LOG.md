@@ -554,10 +554,43 @@
 
 #### Integration Update
 - [x] Menghubungkan formulir ke layanan Resend dan mengujinya dengan layanan tiruan.
-- [ ] Menguji pengiriman ke email Renno dengan kunci asli.
+- [x] Menguji pengiriman ke email Renno dengan kunci asli.
 
 **Commit terkait:**
 - Membuat merpati terbang dan bergerak lebih hidup (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
+
+### Project: Porto
+**Modul/Halaman:** Bagian pembuka
+
+**Ringkasan:** Menambahkan karakter kartun Renno di kiri laptop, dengan merpati di kanan.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan karakter Renno yang melambai, berkedip, dan melirik kursor.
+
+#### UI Update
+- [x] Menata ulang karakter, laptop, dan merpati supaya seimbang di laptop dan HP.
+- [x] Membuat merpati terbang di belakang karakter.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Mengirim pesan formulir kontak langsung ke email (task sebelumnya)
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
