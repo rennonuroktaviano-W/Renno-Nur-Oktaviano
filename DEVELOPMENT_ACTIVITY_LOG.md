@@ -360,3 +360,35 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Pita berjalan
+
+**Ringkasan:** Mengganti daftar teknologi di pita berjalan dengan kalimat santai.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- Tidak ada perubahan pada bagian ini.
+
+#### UI Update
+- [x] Mengganti isi kedua pita dan memperlambat gerakannya agar mudah dibaca.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menambahkan CV versi bahasa Indonesia (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
