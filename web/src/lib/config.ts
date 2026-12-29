@@ -6,8 +6,8 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   apiUrl: process.env.NEXT_PUBLIC_API_URL || "",
   email: "rennonuroktaviano@gmail.com",
-  /** Letakkan PDF di `public/`, lalu isi misalnya "/cv-renno.pdf". Kosong berarti belum tersedia. */
-  cv: "",
+  /** PDF di `public/`. Sumbernya ada di `docs/cv/`. Kosong berarti belum tersedia. */
+  cv: "/cv-renno-nur-oktaviano.pdf",
   socials: [
     { label: "GitHub", href: "https://github.com/rennonuroktaviano-W" },
     {

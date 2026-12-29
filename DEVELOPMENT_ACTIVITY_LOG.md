@@ -231,3 +231,35 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** CV
+
+**Ringkasan:** Membuat CV satu halaman berbahasa Inggris dan memasangnya di website.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan CV PDF beserta sumbernya di `docs/cv/`.
+
+#### UI Update
+- [x] Mengganti penanda CV di bagian perekrut dengan tombol unduh.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Membangun website portofolio City Bird dalam satu halaman scroll (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

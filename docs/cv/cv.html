@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Renno Nur Oktaviano - Software Engineer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;500;600;700;800&display=block">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 210mm; padding: 10mm 15mm 8mm; font: 400 9.2pt/1.4 Figtree, Arial, sans-serif; color: #2b0f3a; -webkit-print-color-adjust: exact; border-top: 3.5mm solid #ff6d4d; }
+  a { color: inherit; text-decoration: none; }
+  h1 { font: 400 27pt/1 "Bowlby One", Impact, sans-serif; letter-spacing: -.01em; }
+  .role { margin-top: 2mm; font-size: 12pt; font-weight: 700; }
+  .contact { margin-top: 1.6mm; font-size: 8.7pt; font-weight: 500; }
+  .contact a, .contact span { margin-right: 3mm; white-space: nowrap; }
+  h2 { margin: 4.3mm 0 1.8mm; padding-bottom: .8mm; border-bottom: .5mm solid #2b0f3a; font-size: 11pt; font-weight: 800; }
+  h3 { font-size: 10pt; font-weight: 800; }
+  .row { display: flex; justify-content: space-between; gap: 5mm; align-items: baseline; }
+  .meta { font-size: 8.8pt; font-weight: 600; white-space: nowrap; }
+  .item { break-inside: avoid; }
+  .item + .item { margin-top: 2.2mm; }
+  ul { margin: .5mm 0 0 4mm; }
+  li { padding-left: .5mm; }
+  li::marker { color: #ff6d4d; }
+  dl { display: grid; grid-template-columns: 41mm 1fr; row-gap: .7mm; }
+  dt { font-weight: 800; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Renno Nur Oktaviano</h1>
+    <p class="role">Software Engineer, Web, Mobile and AI-Assisted Development</p>
+    <p class="contact">
+      <span>Indonesia (UTC+7)</span>
+      <a href="mailto:rennonuroktaviano@gmail.com">rennonuroktaviano@gmail.com</a>
+      <a href="https://github.com/rennonuroktaviano-W">github.com/rennonuroktaviano-W</a>
+      <a href="https://www.linkedin.com/in/renno-nur-oktaviano-869675380">linkedin.com/in/renno-nur-oktaviano-869675380</a>
+    </p>
+  </header>
+
+  <h2>Professional Summary</h2>
+  <p>Full-stack software engineer who takes products from first conversation to working software across web, mobile, and backend. Architects multi-role platforms in which customers, field teams, and administrators operate on a single source of truth. Combines an AI-accelerated workflow with disciplined engineering: transactional integrity, access control, automated quality gates, and maintainable code. Directs AI coding agents to increase delivery speed while retaining full ownership of architecture, review, and testing.</p>
+
+  <h2>Core Competencies</h2>
+  <dl>
+    <dt>Languages</dt><dd>TypeScript, JavaScript, PHP, Dart, SQL, HTML, CSS</dd>
+    <dt>Web and mobile</dt><dd>Next.js (App Router), React, Tailwind CSS, Flutter, Laravel Blade</dd>
+    <dt>Backend and data</dt><dd>Laravel, REST API design, Prisma ORM, Supabase, PostgreSQL, MySQL, MariaDB</dd>
+    <dt>Engineering practice</dt><dd>Data modeling, authentication and authorization, automated testing, GitHub Actions, Git</dd>
+    <dt>AI-assisted engineering</dt><dd>Vibe coding with AI agents, prompt-driven prototyping, AI-supported debugging, code review</dd>
+  </dl>
+
+  <h2>Selected Engineering Projects</h2>
+  <div class="item">
+    <div class="row"><h3>SILKA Finance, internal financial back office</h3><span class="meta">Laravel, PHP, MariaDB | 2026</span></div>
+    <ul>
+      <li>Engineered a transaction engine that uses atomic database transactions and row-level locking to keep account balances consistent under concurrent requests.</li>
+      <li>Delivered chart of accounts, annual targets, user management, and financial reporting with print and Excel output.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>RecyTrack, waste collection platform</h3><span class="meta">Flutter, Next.js, TypeScript, Supabase | 2026</span></div>
+    <ul>
+      <li>Architected an ecosystem of three applications for residents, field officers, and administrators on one shared backend.</li>
+      <li>Designed database access policies with row-level security to separate what each role can read and change.</li>
+      <li>Established a GitHub Actions pipeline that enforces linting, type checks, automated tests, and builds on every push.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>Swasana POS, coffee shop operations system</h3><span class="meta">Next.js, TypeScript, Flutter, Supabase | 2026</span></div>
+    <ul>
+      <li>Unified table ordering, cashier operations, administration, and an employee mobile app within a single monorepo.</li>
+      <li>Exposed shared business data to the employee app through a dedicated API layer.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>Toko Madura, retail point of sale (<a href="https://toko-madura.vercel.app">toko-madura.vercel.app</a>)</h3><span class="meta">Next.js, Prisma, MariaDB | 2026</span></div>
+    <ul>
+      <li>Shipped a live point of sale with QRIS and cash checkout, automatic stock deduction, receipt printing, and sales history.</li>
+      <li>Secured administration with signed JWT sessions, bcrypt password hashing, and protected routes.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>Villora, villa discovery platform</h3><span class="meta">Next.js, TypeScript, Flutter | 2026</span></div>
+    <ul>
+      <li>Developed companion web and mobile applications for exploring and comparing villas by price, capacity, and facilities.</li>
+    </ul>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="row"><h3>Freelance Full-Stack Developer</h3><span class="meta">2024 to 2025</span></div>
+    <ul><li>Delivered full-stack solutions for small businesses, covering inventory, invoicing, and web presence.</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><h3>Backend Developer Intern, PT. Deswa Invisco Multitama</h3><span class="meta">2024</span></div>
+    <ul><li>Built REST services and internal tools with PHP and MySQL, and contributed through code review.</li></ul>
+  </div>
+
+  <h2>Certification</h2>
+  <div class="row"><p><a href="https://freecodecamp.org/certification/rennonuroktaviano/responsive-web-design"><strong>Responsive Web Design</strong>, freeCodeCamp Developer Certification, approximately 300 hours of work</a></p><span class="meta">October 2025</span></div>
+</body>
+</html>

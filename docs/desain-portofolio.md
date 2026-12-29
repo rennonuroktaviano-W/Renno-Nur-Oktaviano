@@ -76,7 +76,7 @@ Satu proyek berisi: nama, ringkasan, platform, teknologi, tautan kode, tautan ap
 | Kondisi | Perilaku |
 |---|---|
 | Proyek tanpa aplikasi online | Tautan aplikasi tidak ditampilkan |
-| CV belum tersedia | Penanda "CV coming soon". Tombol unduh muncul setelah `cv` diisi di `web/src/lib/config.ts` |
+| CV | Diunduh dari bagian Hiring. Sumbernya `docs/cv/cv.html` |
 | Gambar layar belum tersedia | Penanda "Screenshots coming soon" di tiap proyek |
 | Layar pendek atau kecil | Panel proyek tidak menumpuk agar semua isi terbaca |
 | Salin email ditolak browser | Teks meminta pengunjung menyalin manual |
@@ -129,7 +129,7 @@ Satu proyek berisi: nama, ringkasan, platform, teknologi, tautan kode, tautan ap
 
 ## 10. Keputusan yang belum selesai
 
-1. File CV dalam bahasa Inggris.
+1. Pendidikan serta tahun magang dan freelance di CV perlu diperiksa Renno.
 2. Gambar layar kelima proyek.
 3. Cara formulir mengirim pesan: sekarang lewat aplikasi email pengunjung. Pengiriman langsung membutuhkan layanan email.
 4. Peran Renno, tahun, dan hasil nyata tiap proyek.
