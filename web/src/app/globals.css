@@ -255,8 +255,9 @@ body {
   }
 }
 .person-head { animation: person-head 6s ease-in-out infinite; }
-.person-wave { animation: person-wave 5s ease-in-out infinite; }
-.greet-person:hover .person-wave { animation-duration: 1.6s; }
+.person-cup { animation: person-cup 5s ease-in-out infinite; }
+.renno:hover .person-cup { animation: person-cheers 1.2s ease-in-out infinite; }
+.aroma { transform-box: fill-box; transform-origin: 50% 100%; animation: aroma 2.8s ease-out infinite backwards; }
 
 /* Merpati berdiri: menoleh, membusungkan dada, menggoyang ekor, dan melompat kecil. */
 .head { transform-box: fill-box; transform-origin: 30% 90%; animation: var(--head, look 7s ease-in-out infinite); }
@@ -309,7 +310,7 @@ body {
 .fly-away { animation: fly-away 1.5s ease-in forwards; }
 
 /* Berhenti selama tidak terlihat, lihat `use-pause-offscreen.ts`. */
-.person-head, .person-wave, .head, .chest, .tail, .hop, .leg-far, .leg-near, .flap, .flap-tip, .glide, .scarf,
+.person-head, .person-cup, .aroma, .head, .chest, .tail, .hop, .leg-far, .leg-near, .flap, .flap-tip, .glide, .scarf,
 .bob, .lid, .wing, .twinkle, .twinkle-late, .train, .clouds, .spin, .steam, .rock, .road, .jig,
 .pin, .print, .grow, .coin, .wave, .typing, .marquee {
   animation-play-state: var(--play, running);
@@ -325,10 +326,13 @@ body {
 @keyframes blink { 0%, 93%, 100% { opacity: 0; } 94%, 98% { opacity: 1; } }
 @keyframes shrug { 0%, 88%, 100% { transform: none; } 92% { transform: rotate(12deg); } 96% { transform: rotate(-4deg); } }
 @keyframes person-head { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(3deg) translateY(2px); } }
-@keyframes person-wave {
-  0%, 40%, 100% { transform: rotate(-4deg); }
-  8%, 24% { transform: rotate(-22deg); }
-  16%, 32% { transform: rotate(16deg); }
+@keyframes person-cup { 0%, 100% { transform: none; } 50% { transform: translateY(-7px) rotate(3deg); } }
+@keyframes person-cheers { 0%, 100% { transform: translateY(-10px); } 50% { transform: translateY(-24px) rotate(-7deg); } }
+@keyframes aroma {
+  0% { transform: translateY(16px) scale(0.6, 0.5); opacity: 0; }
+  30% { transform: translateY(2px) scale(1, 0.9) skewX(6deg); opacity: 0.95; }
+  65% { transform: translateY(-14px) scale(1.15, 1.05) skewX(-8deg); opacity: 0.8; }
+  100% { transform: translateY(-34px) scale(1.4, 1.15) skewX(8deg); opacity: 0; }
 }
 @keyframes look {
   0%, 24%, 56%, 100% { transform: none; }

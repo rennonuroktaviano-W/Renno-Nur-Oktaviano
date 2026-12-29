@@ -594,3 +594,36 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Karakter Renno di bagian pembuka
+
+**Ringkasan:** Menggambar ulang karakter Renno supaya lebih menarik dan memegang gelas kopi putih.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan gelas kopi putih dengan animasi uap aroma.
+
+#### UI Update
+- [x] Menggambar ulang wajah, rambut, dan lengan karakter.
+- [x] Mengganti lambaian tangan dengan gerakan mengangkat gelas.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menambahkan karakter Renno di bagian pembuka (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
