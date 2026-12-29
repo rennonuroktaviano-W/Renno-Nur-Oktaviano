@@ -124,3 +124,38 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+## 29 Desember 2026
+
+### Project: Porto
+**Modul/Halaman:** Desain portofolio (dokumen dan prototipe)
+
+**Ringkasan:** Menyusun dokumen desain dan prototipe interaktif konsep The Block. Kode website belum diubah.
+
+#### Fixed
+- [x] Memperbaiki menu prototipe yang melewati layar HP.
+
+#### Add
+- [x] Menambahkan `docs/desain-portofolio.md` berisi pengguna, struktur halaman, alur, identitas visual, dan keputusan yang belum selesai.
+
+#### UI Update
+- [x] Membuat tiga arah desain beranda sebagai pembanding.
+- [x] Membuat prototipe tujuh halaman dengan maket kota 3D, mode malam, dan tampilan HP.
+
+#### Logic Update
+- [x] Mensimulasikan pencarian, filter, dan formulir kontak di prototipe.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Membuat website portofolio dengan animasi bertema subway New York (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
