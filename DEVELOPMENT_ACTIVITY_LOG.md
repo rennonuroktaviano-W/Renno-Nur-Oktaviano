@@ -159,3 +159,38 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Desain portofolio (konsep City Bird)
+
+**Ringkasan:** Mengganti konsep The Block dengan City Bird yang lebih ramai, berwarna, dan penuh animasi. Kode website belum diubah.
+
+#### Fixed
+- [x] Memperbaiki sayap merpati yang tidak mengepak saat terbang.
+- [x] Memperbaiki judul proyek yang menempel ke gambar.
+
+#### Add
+- [x] Menambahkan maskot merpati dan lima adegan proyek pada prototipe.
+
+#### UI Update
+- [x] Membuat ulang prototipe tujuh halaman dengan warna dan huruf baru.
+- [x] Menambahkan animasi pada judul, kartu, tombol, formulir, dan perpindahan halaman.
+- [x] Memperbarui identitas visual di `docs/desain-portofolio.md`.
+
+#### Logic Update
+- [x] Menambahkan tombol penghenti animasi pada prototipe.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menambahkan dokumen desain portofolio konsep The Block (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
