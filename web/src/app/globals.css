@@ -236,6 +236,17 @@ body {
 .fly-away { animation: fly-away 1.5s cubic-bezier(0.5, 0, 0.8, 0.5) forwards; }
 .fly-back { animation: fly-back 1s cubic-bezier(0.2, 0.8, 0.3, 1); }
 
+/* Berhenti selama tidak terlihat, lihat `use-pause-offscreen.ts`. */
+.bob, .lid, .wing, .twinkle, .twinkle-late, .train, .clouds, .spin, .steam, .rock, .road, .jig,
+.pin, .print, .grow, .coin, .wave, .typing, .marquee {
+  animation-play-state: var(--play, running);
+}
+
+/* Gambar induk tidak terlihat, jadi hanya salinannya yang bergerak. */
+.sprite {
+  --play: paused;
+}
+
 @keyframes letter-in { from { transform: translateY(0.8em) rotate(22deg) scale(0.3); opacity: 0; } }
 @keyframes bob { 50% { transform: translate(5px, 3px); } }
 @keyframes blink { 0%, 93%, 100% { opacity: 0; } 94%, 98% { opacity: 1; } }

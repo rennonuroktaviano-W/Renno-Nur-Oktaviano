@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { Bird } from "@/components/city/bird";
 import { Letters } from "@/components/motion/letters";
 import { useMotionState } from "@/components/motion/motion-provider";
+import { usePauseOffscreen } from "@/hooks/use-pause-offscreen";
 import { siteConfig } from "@/lib/config";
 
 /** Merpati di atap. Terbang lalu kembali saat diklik. */
@@ -38,6 +39,7 @@ function RooftopBird() {
 export function Hero() {
   const ref = useRef<HTMLElement>(null);
   const { calm } = useMotionState();
+  usePauseOffscreen(ref);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
   const far = useTransform(scrollYProgress, [0, 1], [0, calm ? 0 : 150]);
   const near = useTransform(scrollYProgress, [0, 1], [0, calm ? 0 : 70]);

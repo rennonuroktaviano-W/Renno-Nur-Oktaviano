@@ -1,3 +1,7 @@
+"use client";
+
+import { useRef } from "react";
+import { usePauseOffscreen } from "@/hooks/use-pause-offscreen";
 import { skills } from "@/lib/projects";
 
 function Row({ reverse = false }: { reverse?: boolean }) {
@@ -18,8 +22,12 @@ function Row({ reverse = false }: { reverse?: boolean }) {
 
 /** Pita berjalan sebagai hiasan. Daftar aslinya ada di bagian keahlian. */
 export function Ticker() {
+  const ref = useRef<HTMLDivElement>(null);
+  usePauseOffscreen(ref);
+
   return (
     <div
+      ref={ref}
       aria-hidden="true"
       className="display relative z-20 -mt-6 h-[150px] overflow-x-clip text-[32px] whitespace-nowrap"
     >
