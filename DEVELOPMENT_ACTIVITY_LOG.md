@@ -459,3 +459,36 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Kotak fitur proyek dan HRIS Dignity
+
+**Ringkasan:** Mengisi kotak fitur yang kosong dengan ilustrasi bergerak dan teks yang lebih besar.
+
+#### Fixed
+- [x] Memperbaiki judul fitur yang terlalu dekat dengan tepi kotak di layar 1024 piksel.
+
+#### Add
+- [x] Menambahkan 24 ilustrasi, satu untuk setiap fitur.
+
+#### UI Update
+- [x] Menata ulang kotak fitur untuk laptop dan HP.
+- [x] Menggerakkan gambar hanya pada kotak yang dipilih atau disentuh kursor.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Mengubah tulisan seluruh website menjadi profesional (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

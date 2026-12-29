@@ -30,10 +30,10 @@ export const experience: Experience = {
     summary:
       "A complete HR platform for multiple companies. HR teams work from a web portal, while employees manage their own needs from a mobile app.",
     modules: [
-      { name: "Attendance", text: "Employees check in with a verified location and photo." },
-      { name: "Payroll", text: "HR prepares salaries, and employees receive a PDF payslip." },
-      { name: "Leave", text: "Requests, approvals, and balances are managed in one place." },
-      { name: "HR tickets", text: "Employees raise a request and are notified when HR responds." },
+      { name: "Attendance", art: "attendance", text: "Employees check in with a verified location and photo." },
+      { name: "Payroll", art: "payroll", text: "HR prepares salaries, and employees receive a PDF payslip." },
+      { name: "Leave", art: "leave", text: "Requests, approvals, and balances are managed in one place." },
+      { name: "HR tickets", art: "tickets", text: "Employees raise a request and are notified when HR responds." },
     ],
   },
 };
