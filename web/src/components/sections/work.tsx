@@ -39,10 +39,6 @@ export function Work() {
                     View on GitHub
                     <span className="sr-only">: {project.name}</span>
                   </a>
-                  {/* Penanda sampai gambar layar proyek tersedia. */}
-                  <span className="rounded-full border-[3px] border-dashed border-ink px-4 py-2 text-base font-extrabold">
-                    Screenshots coming soon
-                  </span>
                 </div>
               </div>
               <Tilt className={`min-w-0 flex-[1_1_300px] ${index % 2 ? "lg:-order-1" : ""}`}>

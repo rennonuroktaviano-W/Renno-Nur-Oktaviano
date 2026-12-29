@@ -82,7 +82,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 |---|---|
 | Proyek tanpa aplikasi online | Tautan aplikasi tidak ditampilkan |
 | CV | Diunduh dari bagian Hiring. Sumbernya `docs/cv/cv.html` |
-| Gambar layar belum tersedia | Penanda "Screenshots coming soon" di tiap proyek |
+| Gambar layar belum tersedia | Tidak ditampilkan penanda apa pun; proyek memakai ilustrasi |
 | Layar pendek atau kecil | Panel proyek tidak menumpuk agar semua isi terbaca |
 | Salin email ditolak browser | Teks meminta pengunjung menyalin manual |
 | Pengurangan gerakan aktif | Semua animasi mati dan semua isi langsung tampil |
