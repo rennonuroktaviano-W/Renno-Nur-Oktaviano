@@ -1,6 +1,7 @@
 import { ContactIntentProvider } from "@/components/contact/contact-intent";
 import { Clients } from "@/components/sections/clients";
 import { Contact } from "@/components/sections/contact";
+import { Experience } from "@/components/sections/experience";
 import { Flock } from "@/components/sections/flock";
 import { Footer } from "@/components/sections/footer";
 import { Hero } from "@/components/sections/hero";
@@ -21,6 +22,7 @@ export default function HomePage() {
         <Skills />
         <Clients />
         <Steps />
+        <Experience />
         <Hiring />
         <Contact />
       </main>

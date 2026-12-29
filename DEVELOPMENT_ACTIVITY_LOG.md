@@ -295,3 +295,35 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Pengalaman kerja dan performa animasi
+
+**Ringkasan:** Menampilkan pengalaman di PT. Deswa Invisco Multitama pada website dan meringankan animasi.
+
+#### Fixed
+- [x] Memperbaiki animasi yang berat di HP karena gambar di luar layar tetap bergerak.
+
+#### Add
+- [x] Menambahkan bagian pengalaman kerja dengan adegan HRIS Dignity.
+
+#### UI Update
+- [x] Menambahkan merpati yang terbang dari masa magang ke kontrak mengikuti scroll.
+
+#### Logic Update
+- [x] Menghentikan animasi selama gambarnya tidak terlihat.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Memperbarui pengalaman kerja PT Deswa di CV (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

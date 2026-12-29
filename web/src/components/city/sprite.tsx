@@ -1,7 +1,7 @@
 /** Semua gambar City Bird. Dipakai ulang lewat <use>, jadi cukup dimuat sekali. */
 export function Sprite() {
   return (
-    <svg aria-hidden="true" width="0" height="0" className="absolute">
+    <svg aria-hidden="true" width="0" height="0" className="sprite absolute">
 <symbol id="bird" viewBox="0 0 290 250">
 <g fill="none" stroke="#ff6d4d" strokeWidth="8" strokeLinecap="round">
 <path d="M128 200v40M112 242h34M160 200v40M144 242h34" />
@@ -115,6 +115,33 @@ export function Sprite() {
 <g className="coin">
 <circle cx="112" cy="70" r="38" fill="#dcf27a" />
 <circle cx="112" cy="70" r="25" fill="none" stroke="#2b0f3a" strokeWidth="7" />
+</g>
+</symbol>
+<symbol id="scene-hris" viewBox="0 0 400 300">
+<path fill="#dcf27a" d="M0 0h400v300H0z" />
+<circle cx="205" cy="150" r="128" fill="#eef9b8" />
+<g className="rock">
+<rect x="138" y="26" width="138" height="248" rx="24" fill="#2b0f3a" />
+<rect x="149" y="42" width="116" height="216" rx="13" fill="#19c5a3" />
+<path d="M149 118h116M149 186h116M190 42v216M232 42v216" stroke="#efe4ff" strokeWidth="7" />
+<circle cx="207" cy="150" r="42" fill="#f59bdb" opacity="0.75" />
+<g className="pin">
+<path fill="#ff6d4d" d="M207 158c-30-36-24-64 0-64s30 28 0 64z" />
+<circle cx="207" cy="116" r="9" fill="#fff" />
+</g>
+<rect x="161" y="212" width="92" height="32" rx="16" fill="#fff" />
+<path d="M190 228l10 9 19-18" fill="none" stroke="#2b0f3a" strokeWidth="6" strokeLinecap="round" />
+</g>
+<circle cx="78" cy="94" r="46" fill="#fff" stroke="#2b0f3a" strokeWidth="9" />
+<path d="M78 94v-23" stroke="#2b0f3a" strokeWidth="8" strokeLinecap="round" />
+<g className="spin">
+<circle cx="78" cy="94" r="32" fill="none" />
+<path d="M78 94h26" stroke="#ff6d4d" strokeWidth="6" strokeLinecap="round" />
+</g>
+<g className="jig">
+<path fill="#fff" d="M298 128h80v112l-10-8-10 8-10-8-10 8-10-8-10 8-10-8-10 8z" />
+<path d="M312 148h50M312 166h34M312 184h50" stroke="#2b0f3a" strokeWidth="7" />
+<circle cx="350" cy="208" r="11" fill="#ff6d4d" />
 </g>
 </symbol>
     </svg>

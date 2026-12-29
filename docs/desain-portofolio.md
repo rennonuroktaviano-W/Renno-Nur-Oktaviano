@@ -33,7 +33,8 @@ flowchart TD
   Flock --> Skills[Skills, with receipts]
   Skills --> Clients[Untuk klien]
   Clients --> Steps[How we get there]
-  Steps --> Hiring[Untuk perekrut]
+  Steps --> Experience[Pengalaman di PT Deswa]
+  Experience --> Hiring[Untuk perekrut]
   Hiring --> Contact[Send a pigeon]
   Contact --> Footer
   Skills -.-> Work
@@ -48,6 +49,7 @@ flowchart TD
 | Skills | Membuktikan keahlian | Pilih teknologi, lalu muncul proyek yang memakainya |
 | Clients | Meyakinkan pemilik usaha | Web, mobile, dan backend |
 | Steps | Menjelaskan cara kerja | Merpati berjalan melewati empat tahap mengikuti scroll |
+| Experience | Membuktikan pengalaman kerja | Magang, kontrak freelance, dan HRIS Dignity |
 | Hiring | Meyakinkan perekrut | Profil dan CV |
 | Contact | Menerima pesan | Formulir proyek atau lowongan, email, tautan sosial |
 | Not found | Mengembalikan pengunjung | Tautan ke halaman utama |
@@ -70,6 +72,8 @@ Alamat lama `/profil`, `/proyek`, dan `/kontak` dialihkan ke bagian yang sesuai.
 ## 5. Data
 
 Satu proyek berisi: nama, ringkasan, platform, teknologi, tautan kode, tautan aplikasi (opsional), dan daftar modul. Satu modul berisi nama dan penjelasan. Bagian keahlian mengambil bukti dari teknologi milik proyek, jadi tidak ada data ganda.
+
+Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di `docs/cv/cv.html`.
 
 ## 6. Kondisi khusus
 
@@ -99,7 +103,7 @@ Satu proyek berisi: nama, ringkasan, platform, teknologi, tautan kode, tautan ap
 | Toska | `#19c5a3` | Clients dan Villora |
 | Koral | `#ff6d4d` | Hiring dan Swasana POS |
 | Pistachio | `#dcf27a` | Sorotan dan RecyTrack |
-| Periwinkle | `#93a4ff` | SILKA Finance dan halaman 404 |
+| Periwinkle | `#93a4ff` | SILKA Finance, Experience, dan halaman 404 |
 | Lilac | `#efe4ff` | Latar isi |
 
 **Daftar gerakan**
@@ -119,6 +123,7 @@ Satu proyek berisi: nama, ringkasan, platform, teknologi, tautan kode, tautan ap
 
 - [x] Tidak melewati layar pada lebar 320, 360, 390, 820, 1024, dan 1280px
 - [x] Modul, keahlian, pemeriksaan formulir, tautan antarbagian, dan penghenti gerakan
+- [x] Animasi sekitar 60 fps di laptop dan 46 sampai 54 fps di simulasi HP lambat. Scroll sangat cepat di simulasi HP turun ke 21 fps
 - [ ] Uji kelancaran animasi di HP asli
 - [ ] Uji dengan pembaca layar
 
