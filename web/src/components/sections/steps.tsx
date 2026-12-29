@@ -8,8 +8,8 @@ import { useMotionState } from "@/components/motion/motion-provider";
 
 const steps = [
   { name: "Scout", text: "You tell me who uses it and what goes wrong today." },
-  { name: "Sketch", text: "I map the workflow and show you a clickable prototype." },
-  { name: "Build", text: "I build it part by part, and you try each one." },
+  { name: "Sketch", text: "I turn it into something you can click before it gets built." },
+  { name: "Build", text: "It comes together piece by piece, and you try each one." },
   { name: "Launch", text: "It goes live, and your team learns how to use it." },
 ];
 

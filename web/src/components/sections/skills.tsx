@@ -18,8 +18,8 @@ export function Skills() {
       <h2 className="display text-[clamp(2.4rem,6.4vw,6rem)]">
         <Letters text="Skills, with receipts" />
       </h2>
-      <p className="mt-4 mb-6 text-xl font-semibold">Pick a technology to see where I used it.</p>
-      <div role="group" aria-label="Technology" className="flex flex-wrap gap-2.5">
+      <p className="mt-4 mb-6 text-xl font-semibold">Pick a tool and see what I made with it.</p>
+      <div role="group" aria-label="Tools" className="flex flex-wrap gap-2.5">
         {skills.map((name) => (
           <button
             key={name}

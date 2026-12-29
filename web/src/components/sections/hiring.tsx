@@ -14,9 +14,9 @@ export function Hiring() {
           <Letters text="First chat to working app." />
         </h2>
         <p className="max-w-[50ch] text-[21px] leading-snug font-semibold">
-          I work across web, mobile, and backend, so the whole product stays consistent. I care
-          about clean code, tidy interfaces, and a backend that holds up. I use AI to move faster,
-          and the decisions stay mine.
+          I like owning the whole journey: listening first, designing with care, and staying close
+          until it works for the people who use it. I use AI to move faster, and the decisions stay
+          mine.
         </p>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <ContactLink intent="role">Contact me about a role</ContactLink>

@@ -392,3 +392,38 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Tulisan seluruh halaman
+
+**Ringkasan:** Membuat tulisan website lebih santai dan tetap profesional, dengan lebih sedikit istilah teknis.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- Tidak ada perubahan pada bagian ini.
+
+#### UI Update
+- [x] Mengganti kata di tiga pita merpati terbang.
+- [x] Menulis ulang teks pembuka, proyek, layanan, tahap kerja, pengalaman, dan bagian perekrut.
+- [x] Menampilkan nama teknologi hanya di bagian keahlian.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Mengganti isi pita berjalan dengan kalimat santai (task sebelumnya)
+- Mengganti kata di pita merpati terbang
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

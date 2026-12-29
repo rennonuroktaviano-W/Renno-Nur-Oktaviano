@@ -4,6 +4,8 @@ import { Tilt } from "@/components/motion/tilt";
 import { ProjectModules } from "@/components/sections/project-modules";
 import { projects } from "@/lib/projects";
 
+const places = { Web: "On the web", Mobile: "on your phone" };
+
 export function Work() {
   return (
     <section id="work">
@@ -25,7 +27,7 @@ export function Work() {
                 </h3>
                 <p className="max-w-[42ch] text-xl leading-snug font-semibold">{project.summary}</p>
                 <p className="font-extrabold">
-                  {project.platforms.join(" and ")}, built with {project.stack.join(", ")}
+                  {project.platforms.map((platform) => places[platform]).join(" and ")}
                 </p>
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
                   {project.live && (
@@ -34,8 +36,8 @@ export function Work() {
                     </a>
                   )}
                   <a href={project.repo} className={project.live ? "link" : "btn"}>
-                    Read the code
-                    <span className="sr-only"> for {project.name}</span>
+                    View on GitHub
+                    <span className="sr-only">: {project.name}</span>
                   </a>
                   {/* Penanda sampai gambar layar proyek tersedia. */}
                   <span className="rounded-full border-[3px] border-dashed border-ink px-4 py-2 text-base font-extrabold">

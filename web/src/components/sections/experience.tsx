@@ -64,7 +64,6 @@ export function Experience() {
                 <Letters text={contract.product} />
               </h4>
               <p className="max-w-[42ch] text-xl leading-snug font-semibold">{contract.summary}</p>
-              <p className="font-extrabold">Built with {contract.stack.join(", ")}</p>
             </div>
           </div>
           <ProjectModules modules={contract.modules} />

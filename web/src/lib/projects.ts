@@ -8,7 +8,7 @@ export const projects: Project[] = [
     name: "Swasana POS",
     color: "var(--color-coral)",
     summary:
-      "A coffee shop system where guests order from their table and the whole team works from the same data.",
+      "Guests order from their table, and the whole coffee shop stays in step.",
     platforms: ["Web", "Mobile"],
     modules: [
       { name: "Table ordering", text: "Guests send their order straight from the table." },
@@ -23,7 +23,7 @@ export const projects: Project[] = [
     slug: "villora",
     name: "Villora",
     color: "var(--color-teal)",
-    summary: "A place to explore and compare villas across Indonesia.",
+    summary: "Explore villas across Indonesia and compare your favorites before you pack.",
     platforms: ["Web", "Mobile"],
     modules: [
       { name: "Explore", text: "Browse villas and their models." },
@@ -39,7 +39,7 @@ export const projects: Project[] = [
     name: "RecyTrack",
     color: "var(--color-pistachio)",
     summary:
-      "Household waste pickup that connects residents, field officers, and admins.",
+      "Residents, field officers, and admins share one plan for household waste pickup.",
     platforms: ["Web", "Mobile"],
     modules: [
       { name: "Residents", text: "Residents register their home for pickup." },
@@ -55,7 +55,7 @@ export const projects: Project[] = [
     name: "Toko Madura",
     color: "var(--color-orchid)",
     summary:
-      "A point of sale app for a neighborhood grocery store, already online.",
+      "A neighborhood grocery store with a modern checkout, already online.",
     platforms: ["Web"],
     modules: [
       { name: "Checkout", text: "Take QRIS or cash, then print the receipt." },
@@ -71,12 +71,12 @@ export const projects: Project[] = [
     slug: "silka",
     name: "SILKA Finance",
     color: "var(--color-periwinkle)",
-    summary: "An internal finance system that keeps the numbers in one back office.",
+    summary: "A company's money, coming in and going out, organized in one place.",
     platforms: ["Web"],
     modules: [
       { name: "Transactions", text: "Record money coming in and going out." },
       { name: "Balances", text: "See what each account holds." },
-      { name: "Reports", text: "Turn transactions into reports." },
+      { name: "Reports", text: "See the full story of the month, ready to print." },
       { name: "Targets", text: "Set yearly targets and follow them." },
     ],
     stack: ["Laravel", "PHP", "MariaDB"],

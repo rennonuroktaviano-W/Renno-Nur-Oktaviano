@@ -3,23 +3,23 @@ import { Reveal } from "@/components/motion/reveal";
 
 const offers = [
   {
-    name: "Web",
+    name: "On the web",
     color: "bg-orchid",
-    text: "Websites, admin dashboards, and point of sale systems that run in the browser.",
+    text: "Websites, dashboards, and checkouts your team can open in any browser.",
     proof: "See Toko Madura",
     href: "#toko-madura",
   },
   {
-    name: "Mobile",
+    name: "On your phone",
     color: "bg-pistachio",
-    text: "Apps for customers, field officers, and employees.",
+    text: "Apps for customers at home, crews in the field, and employees on the go.",
     proof: "See RecyTrack",
     href: "#recytrack",
   },
   {
-    name: "Backend",
+    name: "Behind the scenes",
     color: "bg-periwinkle",
-    text: "APIs, access rights, and the database that keeps every screen in step.",
+    text: "The part nobody sees: everyone gets the right access and works from the same numbers.",
     proof: "See SILKA Finance",
     href: "#silka",
   },
@@ -31,15 +31,15 @@ export function Clients() {
       <h2 className="display max-w-[12em] text-[clamp(2.6rem,7.6vw,7.4rem)]">
         <Letters text="One system. Your whole crew on it." />
       </h2>
-      <p className="mt-6 max-w-[48ch] text-[22px] leading-snug font-semibold">
-        Customers, cashiers, field staff, and admins each get their own screen, all fed by the same
-        data. Nobody copies numbers by hand.
+      <p className="mt-6 max-w-[46ch] text-[22px] leading-snug font-semibold">
+        Customers, cashiers, field staff, and admins each get their own screen, and it
+        all stays in sync. Nobody copies numbers by hand.
       </p>
       <div className="mt-14 grid grid-cols-[repeat(auto-fit,minmax(min(100%,280px),1fr))] gap-5">
         {offers.map((offer, index) => (
           <Reveal key={offer.name} index={index}>
             <div className={`grid h-full content-start justify-items-start gap-3.5 rounded-[28px] p-7 ${offer.color}`}>
-              <h3 className="display text-[40px]">{offer.name}</h3>
+              <h3 className="display text-[clamp(1.9rem,2.7vw,2.4rem)]">{offer.name}</h3>
               <p className="text-lg font-semibold">{offer.text}</p>
               <a href={offer.href} className="link">
                 {offer.proof}

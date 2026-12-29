@@ -104,8 +104,8 @@ export function Hero() {
           <Letters text="Software with street smarts." when="load" />
         </h1>
         <div className="pointer-events-auto mt-5 flex flex-wrap items-center gap-x-7 gap-y-4">
-          <p className="max-w-[32ch] text-xl leading-snug font-bold">
-            I&apos;m {siteConfig.name}, a software engineer for web and mobile.
+          <p className="max-w-[34ch] text-xl leading-snug font-bold">
+            I&apos;m {siteConfig.name}, a software engineer who makes busy workdays easier.
           </p>
           <a href="#work" className="btn">
             See my work

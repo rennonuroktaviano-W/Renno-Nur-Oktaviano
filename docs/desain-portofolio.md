@@ -45,7 +45,7 @@ flowchart TD
 | Bagian | Tujuan | Isi utama |
 |---|---|---|
 | Hero | Menjelaskan Renno dalam beberapa detik | Kota bergerak, maskot, tombol ke proyek |
-| Work | Memahami tiap sistem | Lima panel yang menumpuk saat di-scroll, modul yang bisa dibuka, teknologi, tautan |
+| Work | Memahami tiap sistem | Lima panel yang menumpuk saat di-scroll, modul yang bisa dibuka, tautan |
 | Skills | Membuktikan keahlian | Pilih teknologi, lalu muncul proyek yang memakainya |
 | Clients | Meyakinkan pemilik usaha | Web, mobile, dan backend |
 | Steps | Menjelaskan cara kerja | Merpati berjalan melewati empat tahap mengikuti scroll |
@@ -91,6 +91,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 ## 7. Identitas visual
 
 - **Kepribadian:** ramai, cerdik, dan ramah.
+- **Gaya bahasa:** santai, percaya diri, dan tetap profesional. Manfaat untuk orang disebut lebih dulu. Nama teknologi hanya ada di bagian Skills dan CV.
 - **Bentuk:** bidang warna besar, sudut membulat, dan ilustrasi datar tanpa gradasi.
 - **Warna:** diambil dari kilau leher dan kaki merpati, bukan kuning taksi atau hitam merah.
 - **Huruf:** Bowlby One untuk judul, Figtree untuk teks.

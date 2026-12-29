@@ -16,5 +16,5 @@ export type InternshipWork = {
 export type Experience = {
   company: string;
   internship: Role & { work: InternshipWork[] };
-  contract: Role & { product: string; stack: string[]; modules: ProjectModule[] };
+  contract: Role & { product: string; modules: ProjectModule[] };
 };

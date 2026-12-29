@@ -1,6 +1,6 @@
 import type { Experience } from "@/types/experience";
 
-/** Isi harus sama dengan CV di `docs/cv/cv.html`. */
+/** Faktanya harus sama dengan CV di `docs/cv/cv.html`. */
 export const experience: Experience = {
   company: "PT. Deswa Invisco Multitama",
   internship: {
@@ -15,11 +15,11 @@ export const experience: Experience = {
       },
       {
         name: "Deswa CoreSystem",
-        text: "One login dashboard, plus a workflow that takes each registration from draft to delivery.",
+        text: "One front door for internal services, and a clear path from first draft to delivery.",
       },
       {
         name: "Reinsurance Report",
-        text: "Premiums and claims go in. A finished three-sheet Excel workbook comes out.",
+        text: "Premiums and claims go in. A finished Excel report comes out.",
       },
     ],
   },
@@ -28,11 +28,10 @@ export const experience: Experience = {
     period: "December 2026 to now",
     product: "HRIS Dignity",
     summary:
-      "An HR platform for several companies at once: a web portal for HR, a mobile app for employees, and the 44 API routes that connect them.",
-    stack: ["Next.js", "TypeScript", "Flutter", "MariaDB"],
+      "One home for HR across several companies. The HR team works from a web portal, and employees carry the rest in their pocket.",
     modules: [
       { name: "Attendance", text: "Employees check in with their location and a photo." },
-      { name: "Payroll", text: "HR enters the numbers, and the server creates each PDF payslip." },
+      { name: "Payroll", text: "HR enters the numbers, and each payslip is ready as a PDF." },
       { name: "Leave", text: "Requests and balances live in one place." },
       { name: "HR tickets", text: "Employees ask, HR answers, and a notification follows." },
     ],
