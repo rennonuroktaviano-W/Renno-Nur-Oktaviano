@@ -194,3 +194,40 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Website portofolio City Bird
+
+**Ringkasan:** Mengganti seluruh tampilan subway dengan City Bird dalam satu halaman scroll tanpa navbar dan header.
+
+#### Fixed
+- [x] Memperbaiki kartu bukti keahlian yang sempat menampilkan proyek yang salah.
+
+#### Add
+- [x] Menambahkan maskot merpati, lima adegan proyek, dan ikon situs.
+- [x] Menambahkan penanda untuk CV dan gambar layar yang belum tersedia.
+
+#### UI Update
+- [x] Menggabungkan proyek, keahlian, layanan, profil, dan kontak menjadi satu halaman berbahasa Inggris.
+- [x] Menambahkan animasi scroll, huruf judul, kartu, tombol, dan klik.
+- [x] Menghapus halaman, navbar, dan komponen bertema subway.
+
+#### Logic Update
+- [x] Menambahkan pemeriksaan formulir kontak yang membuka aplikasi email pengunjung.
+- [x] Mengalihkan alamat halaman lama ke bagian yang sesuai.
+- [x] Menambahkan tombol penghenti animasi.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Mengganti konsep desain portofolio menjadi City Bird (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

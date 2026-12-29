@@ -6,52 +6,63 @@ export const projects: Project[] = [
   {
     slug: "swasana-pos",
     name: "Swasana POS",
-    letter: "S",
-    color: "#0062cf",
-    ink: "#ffffff",
+    color: "var(--color-coral)",
     summary:
-      "Sistem lengkap untuk Warkop Swasana. Pelanggan memesan dari meja, kasir memproses, admin memantau, dan karyawan memakai aplikasinya sendiri.",
+      "A coffee shop system where guests order from their table and the whole team works from the same data.",
     platforms: ["Web", "Mobile"],
-    stops: ["Pesan dari meja", "Kasir", "Admin", "Aplikasi karyawan"],
+    modules: [
+      { name: "Table ordering", text: "Guests send their order straight from the table." },
+      { name: "Cashier", text: "The cashier picks up and processes each order." },
+      { name: "Admin", text: "Admins keep an eye on the whole shop." },
+      { name: "Staff app", text: "Employees get a mobile app of their own." },
+    ],
     stack: ["Next.js", "TypeScript", "Flutter", "Supabase"],
     repo: `${github}/Swasana-POS`,
   },
   {
     slug: "villora",
     name: "Villora",
-    letter: "V",
-    color: "#ff6319",
-    ink: "#0b0b0b",
-    summary:
-      "Tempat melihat dan membandingkan villa di Indonesia, dari model, harga, dan kapasitas sampai fasilitasnya.",
+    color: "var(--color-teal)",
+    summary: "A place to explore and compare villas across Indonesia.",
     platforms: ["Web", "Mobile"],
-    stops: ["Jelajah villa", "Bandingkan", "Harga", "Fasilitas"],
+    modules: [
+      { name: "Explore", text: "Browse villas and their models." },
+      { name: "Compare", text: "Put villas next to each other before deciding." },
+      { name: "Price and size", text: "Check the cost and how many people fit." },
+      { name: "Facilities", text: "See what each villa comes with." },
+    ],
     stack: ["Next.js", "TypeScript", "Flutter"],
     repo: `${github}/Villora-Website-Villa-Indonesia`,
   },
   {
     slug: "recytrack",
     name: "RecyTrack",
-    letter: "R",
-    color: "#fccc0a",
-    ink: "#0b0b0b",
+    color: "var(--color-pistachio)",
     summary:
-      "Layanan angkut sampah rumah tangga. Warga mendaftarkan rumah, petugas melihat titik angkut di peta, admin mengatur jadwal dan iuran.",
+      "Household waste pickup that connects residents, field officers, and admins.",
     platforms: ["Web", "Mobile"],
-    stops: ["Warga", "Titik angkut", "Petugas", "Admin"],
+    modules: [
+      { name: "Residents", text: "Residents register their home for pickup." },
+      { name: "Pickup points", text: "Every stop appears on a map." },
+      { name: "Officers", text: "Officers see where to collect." },
+      { name: "Admin", text: "Admins set schedules and fees." },
+    ],
     stack: ["Flutter", "Next.js", "TypeScript", "Supabase"],
     repo: `${github}/RecyTrack-Waste-Management-System`,
   },
   {
     slug: "toko-madura",
     name: "Toko Madura",
-    letter: "T",
-    color: "#00843d",
-    ink: "#ffffff",
+    color: "var(--color-orchid)",
     summary:
-      "Aplikasi kasir untuk toko kelontong, dengan pembayaran QRIS atau tunai, stok yang terpotong otomatis, dan struk siap cetak.",
+      "A point of sale app for a neighborhood grocery store, already online.",
     platforms: ["Web"],
-    stops: ["Kasir", "Produk", "Riwayat", "Pengaturan toko"],
+    modules: [
+      { name: "Checkout", text: "Take QRIS or cash, then print the receipt." },
+      { name: "Products", text: "Stock goes down by itself with every sale." },
+      { name: "History", text: "Look back at past transactions." },
+      { name: "Settings", text: "Manage the details of the store." },
+    ],
     stack: ["Next.js", "Prisma", "MariaDB"],
     repo: `${github}/Toko-Madura`,
     live: "https://toko-madura.vercel.app",
@@ -59,16 +70,19 @@ export const projects: Project[] = [
   {
     slug: "silka",
     name: "SILKA Finance",
-    letter: "F",
-    color: "#c81e2b",
-    ink: "#ffffff",
-    summary:
-      "Sistem keuangan internal untuk mengelola transaksi, saldo akun, laporan, dan target tahunan dalam satu back office.",
+    color: "var(--color-periwinkle)",
+    summary: "An internal finance system that keeps the numbers in one back office.",
     platforms: ["Web"],
-    stops: ["Transaksi", "Saldo akun", "Laporan", "Target tahunan"],
+    modules: [
+      { name: "Transactions", text: "Record money coming in and going out." },
+      { name: "Balances", text: "See what each account holds." },
+      { name: "Reports", text: "Turn transactions into reports." },
+      { name: "Targets", text: "Set yearly targets and follow them." },
+    ],
     stack: ["Laravel", "PHP", "MariaDB"],
     repo: `${github}/SILKA-Project`,
   },
 ];
 
-export const featuredProjects = projects.slice(0, 3);
+/** Teknologi unik dari semua proyek, jadi setiap keahlian pasti punya bukti. */
+export const skills = [...new Set(projects.flatMap((project) => project.stack))];

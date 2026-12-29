@@ -2,10 +2,12 @@ export const siteConfig = {
   name: "Renno Nur Oktaviano",
   role: "Software Engineer, Web & Mobile",
   description:
-    "Portofolio Renno Nur Oktaviano, software engineer yang membangun aplikasi web dan mobile dengan Next.js, Flutter, dan Laravel.",
+    "Renno Nur Oktaviano is a software engineer who builds web and mobile apps with Next.js, Flutter, and Laravel.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   apiUrl: process.env.NEXT_PUBLIC_API_URL || "",
   email: "rennonuroktaviano@gmail.com",
+  /** Letakkan PDF di `public/`, lalu isi misalnya "/cv-renno.pdf". Kosong berarti belum tersedia. */
+  cv: "",
   socials: [
     { label: "GitHub", href: "https://github.com/rennonuroktaviano-W" },
     {

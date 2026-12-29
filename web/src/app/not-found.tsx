@@ -1,16 +1,23 @@
-import { PageTitle } from "@/components/layout/page-title";
-import { ArrowLink } from "@/components/ui/arrow-link";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Bird } from "@/components/city/bird";
+import { Letters } from "@/components/motion/letters";
+
+export const metadata: Metadata = { title: "Page not found" };
 
 export default function NotFound() {
   return (
-    <>
-      <PageTitle>Salah jalur.</PageTitle>
-      <div className="px-4 pb-24 sm:px-8 lg:px-12">
-        <p className="mb-8 text-lg text-dim">Halaman ini tidak ditemukan.</p>
-        <ArrowLink href="/" className="button">
-          Kembali ke beranda
-        </ArrowLink>
+    <main className="gutter flex min-h-svh flex-wrap items-end gap-x-[4vw] overflow-x-clip bg-periwinkle pt-16">
+      <div className="grid min-w-0 flex-[1.4_1_340px] justify-items-start gap-6 pb-20">
+        <h1 className="display text-[clamp(3.25rem,9vw,8.75rem)]">
+          <Letters text="Wrong rooftop." when="load" />
+        </h1>
+        <p className="text-xl font-semibold">This page flew off, or the link is old.</p>
+        <Link href="/" className="btn">
+          Fly home
+        </Link>
       </div>
-    </>
+      <Bird className="w-full max-w-[430px] min-w-0 flex-[1_1_280px] -scale-x-100" />
+    </main>
   );
 }

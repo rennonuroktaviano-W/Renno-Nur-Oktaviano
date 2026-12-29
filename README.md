@@ -1,6 +1,6 @@
 # Porto
 
-Website portofolio Renno Nur Oktaviano dengan halaman profil, proyek, dan kontak.
+Website portofolio Renno Nur Oktaviano dengan konsep City Bird: satu halaman panjang berisi proyek, keahlian, layanan, dan kontak.
 
 ## Struktur
 

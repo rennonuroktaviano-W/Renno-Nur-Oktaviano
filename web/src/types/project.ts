@@ -1,17 +1,18 @@
 export type Platform = "Web" | "Mobile";
 
+export type ProjectModule = {
+  name: string;
+  text: string;
+};
+
 export type Project = {
   slug: string;
   name: string;
-  /** Huruf pada bulatan jalur, seperti rambu kereta. */
-  letter: string;
+  /** Warna latar panel, sama dengan warna adegannya. */
   color: string;
-  /** Warna teks yang terbaca di atas `color`. */
-  ink: string;
   summary: string;
   platforms: Platform[];
-  /** Bagian sistem, ditampilkan sebagai stasiun. */
-  stops: string[];
+  modules: ProjectModule[];
   stack: string[];
   repo: string;
   live?: string;

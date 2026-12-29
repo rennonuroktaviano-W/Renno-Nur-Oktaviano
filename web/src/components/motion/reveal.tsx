@@ -1,56 +1,53 @@
 "use client";
 
-import { motion } from "motion/react";
-import type { ReactNode } from "react";
-
-const EASE = [0.16, 1, 0.3, 1] as const;
+import { useEffect, useRef, type ReactNode } from "react";
+import { useMotionState } from "./motion-provider";
 
 type RevealProps = {
   children: ReactNode;
-  delay?: number;
+  /** Urutan muncul, dipakai untuk jeda dan arah miring. */
+  index?: number;
   className?: string;
 };
 
-/** Memunculkan blok dari bawah saat masuk layar. */
-export function Reveal({ children, delay = 0, className }: RevealProps) {
+/** Memantul masuk saat pertama terlihat. Tanpa JavaScript, isinya tetap tampil. */
+export function Reveal({ children, index = 0, className }: RevealProps) {
+  const ref = useRef<HTMLDivElement>(null);
+  const seen = useRef(false);
+  const { calm } = useMotionState();
+
+  useEffect(() => {
+    const element = ref.current;
+    if (!element || calm || seen.current) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        seen.current = true;
+        const tilt = index % 2 ? -5 : 5;
+        element.animate(
+          [
+            { transform: `translateY(90px) rotate(${tilt}deg) scale(.88)`, opacity: 0 },
+            { transform: "translateY(-10px) scale(1.02)", opacity: 1, offset: 0.7 },
+            { transform: "none" },
+          ],
+          {
+            duration: 750,
+            delay: index * 110,
+            fill: "backwards",
+            easing: "cubic-bezier(.2,.8,.2,1)",
+          },
+        );
+      },
+      { threshold: 0.12 },
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [calm, index]);
+
   return (
-    <motion.div
-      className={className}
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.9, delay, ease: EASE }}
-    >
+    <div ref={ref} className={className}>
       {children}
-    </motion.div>
-  );
-}
-
-type RevealWordsProps = { text: string; className?: string };
-
-/** Judul yang naik kata demi kata dari balik garis. */
-export function RevealWords({ text, className }: RevealWordsProps) {
-  return (
-    <motion.span
-      className={`block ${className ?? ""}`}
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: 0.4 }}
-      transition={{ staggerChildren: 0.07 }}
-    >
-      {text.split(" ").map((word, index) => (
-        <span key={index}>
-          <span className="-mb-[0.18em] inline-block overflow-hidden pb-[0.18em] align-bottom">
-            <motion.span
-              className="inline-block"
-              variants={{ hidden: { y: "115%" }, visible: { y: 0 } }}
-              transition={{ duration: 0.9, ease: EASE }}
-            >
-              {word}
-            </motion.span>
-          </span>{" "}
-        </span>
-      ))}
-    </motion.span>
+    </div>
   );
 }

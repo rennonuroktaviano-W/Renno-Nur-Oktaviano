@@ -1,16 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo } from "next/font/google";
-import { SiteFooter } from "@/components/layout/site-footer";
-import { SiteHeader } from "@/components/layout/site-header";
+import { Bowlby_One, Figtree } from "next/font/google";
+import { Sprite } from "@/components/city/sprite";
+import { FeatherBurst } from "@/components/motion/feather-burst";
 import { MotionProvider } from "@/components/motion/motion-provider";
 import { siteConfig } from "@/lib/config";
 import "./globals.css";
 
-const archivo = Archivo({
-  variable: "--font-archivo",
+const bowlby = Bowlby_One({
+  variable: "--font-bowlby",
+  weight: "400",
   subsets: ["latin"],
-  axes: ["wdth"],
 });
+const figtree = Figtree({ variable: "--font-figtree", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -22,26 +23,28 @@ export const metadata: Metadata = {
   openGraph: {
     title: siteConfig.name,
     description: siteConfig.description,
-    locale: "id_ID",
+    locale: "en_US",
     type: "website",
   },
 };
 
-export const viewport: Viewport = { themeColor: "#0b0b0b" };
+export const viewport: Viewport = { themeColor: "#f59bdb" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="id" className={`${archivo.variable} antialiased`}>
-      <body className="flex min-h-svh flex-col">
-        <a href="#konten" className="skip-link">
-          Langsung ke konten
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${bowlby.variable} ${figtree.variable} antialiased`}
+    >
+      <body>
+        <a href="#work" className="skip-link">
+          Skip to the work
         </a>
         <MotionProvider>
-          <SiteHeader />
-          <main id="konten" className="flex-1 overflow-x-clip">
-            {children}
-          </main>
-          <SiteFooter />
+          <Sprite />
+          {children}
+          <FeatherBurst />
         </MotionProvider>
       </body>
     </html>
