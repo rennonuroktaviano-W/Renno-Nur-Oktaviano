@@ -129,7 +129,7 @@ Satu proyek berisi: nama, ringkasan, platform, teknologi, tautan kode, tautan ap
 
 ## 10. Keputusan yang belum selesai
 
-1. Pendidikan serta tahun magang dan freelance di CV perlu diperiksa Renno.
+1. Pendidikan untuk CV.
 2. Gambar layar kelima proyek.
 3. Cara formulir mengirim pesan: sekarang lewat aplikasi email pengunjung. Pengiriman langsung membutuhkan layanan email.
 4. Peran Renno, tahun, dan hasil nyata tiap proyek.

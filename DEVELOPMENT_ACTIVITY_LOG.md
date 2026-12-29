@@ -263,3 +263,35 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** CV (pengalaman kerja)
+
+**Ringkasan:** Menulis ulang CV dengan pengalaman magang dan freelance di PT. Deswa Invisco Multitama.
+
+#### Fixed
+- [x] Memperbaiki perusahaan dan masa kerja freelance serta waktu magang.
+
+#### Add
+- [x] Menambahkan HRIS Dignity, Deswa CoreSystem, dan Reinsurance Report ke pengalaman kerja.
+
+#### UI Update
+- [x] Menambahkan kalimat pembuka dan menempatkan pengalaman kerja di atas proyek.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menambahkan CV dan tombol unduh di website portofolio (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
