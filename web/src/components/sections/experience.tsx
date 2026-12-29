@@ -17,7 +17,7 @@ export function Experience() {
       className="gutter overflow-x-clip bg-periwinkle py-[clamp(72px,10vw,130px)]"
     >
       <h2 className="display max-w-[11em] text-[clamp(2.6rem,7.6vw,7.4rem)]">
-        <Letters text="Came as an intern. Got kept." />
+        <Letters text="From intern to trusted engineer." />
       </h2>
 
       <div className="mt-12">
@@ -37,7 +37,7 @@ export function Experience() {
                   <p className="text-lg font-semibold">{item.text}</p>
                   {item.href && (
                     <a href={item.href} className="link">
-                      See the project
+                      View the project
                     </a>
                   )}
                 </div>

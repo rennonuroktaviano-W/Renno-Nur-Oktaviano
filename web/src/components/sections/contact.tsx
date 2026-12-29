@@ -11,10 +11,10 @@ export function Contact() {
     >
       <div className="grid min-w-0 flex-[1_1_300px] content-start justify-items-start gap-5">
         <h2 className="display text-[clamp(2.9rem,7vw,6.8rem)]">
-          <Letters text="Send a pigeon" />
+          <Letters text="Let's work together" />
         </h2>
         <p className="max-w-[34ch] text-[21px] leading-snug font-semibold">
-          Write your message and mine will carry it. Or email me directly.
+          Tell me about your project or an open role. You are also welcome to email me directly.
         </p>
         <a href={`mailto:${siteConfig.email}`} className="link max-w-full wrap-anywhere">
           {siteConfig.email}

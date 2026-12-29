@@ -4,26 +4,24 @@ import { useRef } from "react";
 import { usePauseOffscreen } from "@/hooks/use-pause-offscreen";
 
 const front = [
-  "Hey, how you doin'?",
-  "Coffee first",
-  "Pigeons welcome",
-  "Take it easy",
-  "Mind the feathers",
-  "Bagels over meetings",
-  "Nice scrolling, by the way",
-  "Stay a while",
+  "Thoughtful design",
+  "Clear communication",
+  "Built to last",
+  "Attention to detail",
+  "Made for real people",
+  "Dependable delivery",
+  "Quality at every step",
 ];
 
 const back = [
-  "Coo coo",
-  "One more slice",
-  "Lookin' good",
-  "No rush",
-  "Watch your fries",
-  "Flap flap",
-  "Best view in town",
-  "Keep strolling",
-  "Pizza counts as lunch",
+  "Listen first",
+  "Plan with care",
+  "Work with purpose",
+  "Keep it simple",
+  "Deliver on promises",
+  "Improve every day",
+  "Earn trust",
+  "Think long term",
 ];
 
 function Row({ phrases, reverse = false }: { phrases: string[]; reverse?: boolean }) {
@@ -45,7 +43,7 @@ function Row({ phrases, reverse = false }: { phrases: string[]; reverse?: boolea
   );
 }
 
-/** Pita berjalan berisi sapaan santai. Hanya hiasan, jadi dilewati pembaca layar. */
+/** Pita berjalan berisi nilai kerja. Hanya hiasan, jadi dilewati pembaca layar. */
 export function Ticker() {
   const ref = useRef<HTMLDivElement>(null);
   usePauseOffscreen(ref);

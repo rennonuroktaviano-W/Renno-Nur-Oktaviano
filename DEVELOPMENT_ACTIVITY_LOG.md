@@ -427,3 +427,35 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Gaya bahasa seluruh website
+
+**Ringkasan:** Mengubah tulisan seluruh website menjadi profesional, jelas, dan minim istilah teknis.
+
+#### Fixed
+- [x] Memperbaiki judul penutup yang terpotong di layar 320 piksel.
+
+#### Add
+- Tidak ada perubahan pada bagian ini.
+
+#### UI Update
+- [x] Menulis ulang judul, penjelasan, tombol, formulir, pita berjalan, dan halaman 404.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Membuat tulisan website lebih santai dan profesional (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

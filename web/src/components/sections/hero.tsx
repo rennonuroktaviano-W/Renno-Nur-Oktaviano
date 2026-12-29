@@ -25,7 +25,7 @@ function RooftopBird() {
   return (
     <button
       type="button"
-      aria-label="Pet the pigeon"
+      aria-label="Make the pigeon fly"
       onClick={() => !calm && !flight && setFlight("away")}
       className="absolute right-[max(7vw,14px)] bottom-[7.2%] z-10 w-[clamp(190px,25vw,350px)] cursor-pointer"
     >
@@ -101,14 +101,14 @@ export function Hero() {
 
       <div className="gutter pointer-events-none relative z-20 pt-[clamp(28px,5svh,64px)]">
         <h1 className="display pointer-events-auto max-w-[11.5em] text-[clamp(2.9rem,min(8.7vw,17svh),8.6rem)]">
-          <Letters text="Software with street smarts." when="load" />
+          <Letters text="Software built for business." when="load" />
         </h1>
         <div className="pointer-events-auto mt-5 flex flex-wrap items-center gap-x-7 gap-y-4">
-          <p className="max-w-[34ch] text-xl leading-snug font-bold">
-            I&apos;m {siteConfig.name}, a software engineer who makes busy workdays easier.
+          <p className="max-w-[40ch] text-xl leading-snug font-bold">
+            I&apos;m {siteConfig.name}, a software engineer who turns daily operations into clear, dependable digital products.
           </p>
           <a href="#work" className="btn">
-            See my work
+            View my work
             <svg aria-hidden="true" viewBox="0 0 16 22" className="w-4">
               <path d="M8 0v19M1 12l7 7 7-7" fill="none" stroke="currentColor" strokeWidth="3.5" />
             </svg>

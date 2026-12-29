@@ -7,10 +7,10 @@ import { ContactLink } from "@/components/contact/contact-intent";
 import { useMotionState } from "@/components/motion/motion-provider";
 
 const steps = [
-  { name: "Scout", text: "You tell me who uses it and what goes wrong today." },
-  { name: "Sketch", text: "I turn it into something you can click before it gets built." },
-  { name: "Build", text: "It comes together piece by piece, and you try each one." },
-  { name: "Launch", text: "It goes live, and your team learns how to use it." },
+  { name: "Discover", text: "We define who it serves and what to improve." },
+  { name: "Design", text: "You review an interactive prototype first." },
+  { name: "Build", text: "You review each finished part in stages." },
+  { name: "Launch", text: "It goes live, with guidance for your team." },
 ];
 
 /** Merpati berjalan dari tahap ke tahap mengikuti scroll. */
@@ -29,7 +29,7 @@ export function Steps() {
   return (
     <section ref={ref} className={`bg-ink text-white ${calm ? "" : "h-[320svh]"}`}>
       <div className="gutter sticky top-0 flex min-h-svh flex-col justify-center overflow-x-clip py-5 sm:py-10">
-        <h2 className="display text-[clamp(2.3rem,6vw,5.6rem)]">How we get there</h2>
+        <h2 className="display text-[clamp(2.3rem,6vw,5.6rem)]">How we work together</h2>
         <div className="relative mt-3 h-[clamp(84px,20svh,210px)] sm:mt-6 border-b-8 border-pistachio">
           <motion.div
             style={calm ? { left: 0 } : { left, x: shift }}
@@ -51,7 +51,7 @@ export function Steps() {
         </ol>
         <div className="mt-4 sm:mt-8">
           <ContactLink intent="project" className="btn btn-light">
-            Tell me about your project
+            Discuss your project
           </ContactLink>
         </div>
       </div>

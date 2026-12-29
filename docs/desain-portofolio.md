@@ -28,14 +28,14 @@ Semua isi berada di satu alamat (`/`) dan dibaca dengan scroll ke bawah. Tidak a
 
 ```mermaid
 flowchart TD
-  Hero --> Work[Fresh off the block: lima proyek]
+  Hero --> Work[Selected work: lima proyek]
   Work --> Flock[Pita warna dan merpati]
-  Flock --> Skills[Skills, with receipts]
+  Flock --> Skills[Expertise, proven in practice]
   Skills --> Clients[Untuk klien]
-  Clients --> Steps[How we get there]
+  Clients --> Steps[How we work together]
   Steps --> Experience[Pengalaman di PT Deswa]
   Experience --> Hiring[Untuk perekrut]
-  Hiring --> Contact[Send a pigeon]
+  Hiring --> Contact[Let's work together]
   Contact --> Footer
   Skills -.-> Work
   Clients -.-> Work
@@ -58,9 +58,9 @@ Alamat lama `/profil`, `/proyek`, dan `/kontak` dialihkan ke bagian yang sesuai.
 
 ## 4. Alur utama
 
-**Calon klien:** melihat proyek, layanan, dan tahapan, lalu menekan "Tell me about your project". Formulir terbuka dengan pilihan "A project".
+**Calon klien:** melihat proyek, layanan, dan tahapan, lalu menekan "Discuss your project". Formulir terbuka dengan pilihan "A project".
 
-**Perekrut:** memilih teknologi, membuka proyek bukti dan kodenya, lalu menekan "Contact me about a role". Formulir terbuka dengan pilihan "A role".
+**Perekrut:** memilih teknologi, membuka proyek bukti dan kodenya, lalu menekan "Discuss a role". Formulir terbuka dengan pilihan "A role".
 
 **Formulir kontak:**
 
@@ -91,7 +91,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 ## 7. Identitas visual
 
 - **Kepribadian:** ramai, cerdik, dan ramah.
-- **Gaya bahasa:** santai, percaya diri, dan tetap profesional. Manfaat untuk orang disebut lebih dulu. Nama teknologi hanya ada di bagian Skills dan CV.
+- **Gaya bahasa:** profesional, jelas, dan ramah. Manfaat untuk orang disebut lebih dulu. Nama teknologi hanya ada di bagian Skills dan CV.
 - **Bentuk:** bidang warna besar, sudut membulat, dan ilustrasi datar tanpa gradasi.
 - **Warna:** diambil dari kilau leher dan kaki merpati, bukan kuning taksi atau hitam merah.
 - **Huruf:** Bowlby One untuk judul, Figtree untuk teks.
@@ -130,7 +130,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 
 ## 9. Asumsi
 
-- Tahapan proyek (Scout, Sketch, Build, Launch) adalah usulan, belum dikonfirmasi Renno.
+- Tahapan proyek (Discover, Design, Build, Launch) adalah usulan, belum dikonfirmasi Renno.
 - Penjelasan modul disusun dari ringkasan proyek di GitHub dan perlu diperiksa Renno.
 
 ## 10. Keputusan yang belum selesai

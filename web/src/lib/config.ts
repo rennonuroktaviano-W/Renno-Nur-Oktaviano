@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Renno Nur Oktaviano",
   role: "Software Engineer, Web & Mobile",
   description:
-    "Renno Nur Oktaviano is a software engineer who builds web and mobile apps with Next.js, Flutter, and Laravel.",
+    "Renno Nur Oktaviano is a software engineer who builds dependable web and mobile products for businesses.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   apiUrl: process.env.NEXT_PUBLIC_API_URL || "",
   email: "rennonuroktaviano@gmail.com",

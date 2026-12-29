@@ -6,34 +6,34 @@ export const experience: Experience = {
   internship: {
     title: "Software Developer Intern",
     period: "June to November 2026",
-    summary: "Six months, three internal systems.",
+    summary: "Contributed to three internal systems in six months.",
     work: [
       {
         name: "SILKA Finance",
-        text: "A back office where account balances stay right, even when two people save at once.",
+        text: "A finance system that keeps account balances accurate, even when several people work at once.",
         href: "#silka",
       },
       {
         name: "Deswa CoreSystem",
-        text: "One front door for internal services, and a clear path from first draft to delivery.",
+        text: "A single entry point for internal services, with a clear approval process from draft to delivery.",
       },
       {
         name: "Reinsurance Report",
-        text: "Premiums and claims go in. A finished Excel report comes out.",
+        text: "Premium and claim records, turned into a complete and consistent Excel report.",
       },
     ],
   },
   contract: {
     title: "Freelance Full-Stack Developer",
-    period: "December 2026 to now",
+    period: "December 2026 to present",
     product: "HRIS Dignity",
     summary:
-      "One home for HR across several companies. The HR team works from a web portal, and employees carry the rest in their pocket.",
+      "A complete HR platform for multiple companies. HR teams work from a web portal, while employees manage their own needs from a mobile app.",
     modules: [
-      { name: "Attendance", text: "Employees check in with their location and a photo." },
-      { name: "Payroll", text: "HR enters the numbers, and each payslip is ready as a PDF." },
-      { name: "Leave", text: "Requests and balances live in one place." },
-      { name: "HR tickets", text: "Employees ask, HR answers, and a notification follows." },
+      { name: "Attendance", text: "Employees check in with a verified location and photo." },
+      { name: "Payroll", text: "HR prepares salaries, and employees receive a PDF payslip." },
+      { name: "Leave", text: "Requests, approvals, and balances are managed in one place." },
+      { name: "HR tickets", text: "Employees raise a request and are notified when HR responds." },
     ],
   },
 };

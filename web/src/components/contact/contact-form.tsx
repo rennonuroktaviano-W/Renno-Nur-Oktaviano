@@ -25,12 +25,12 @@ function validate(values: Values, intent: Intent): Errors {
   if (intent === "role" && !values.company.trim())
     errors.company = "Enter the company name.";
   if (values.message.trim().length < 10)
-    errors.message = "Write at least a sentence so I know how to help.";
+    errors.message = "Describe your request in at least one sentence.";
   return errors;
 }
 
 function compose(values: Values, intent: Intent) {
-  const topic = intent === "role" ? `A role at ${values.company.trim()}` : "A project";
+  const topic = intent === "role" ? `Role at ${values.company.trim()}` : "Project inquiry";
   const body = `${values.message.trim()}\n\n${values.name.trim()}\n${values.email.trim()}`;
   return { subject: `${topic}, from ${values.name.trim()}`, body };
 }
@@ -116,9 +116,9 @@ export function ContactForm() {
       <div className="rounded-[32px] bg-white p-5 sm:p-10">
         {phase === "ready" ? (
           <div role="status" className="grid justify-items-start gap-5 py-10">
-            <h3 className="display text-[clamp(2.1rem,4vw,3.5rem)]">Check your email app</h3>
+            <h3 className="display text-[clamp(2.1rem,4vw,3.5rem)]">Your message is ready</h3>
             <p className="text-xl">
-              Your message is waiting there. Press send and it&apos;s on its way to me.
+              Your email app should now be open with the message filled in. Press send to deliver it.
             </p>
             <p>Nothing opened? Copy the message and send it to {siteConfig.email}.</p>
             <div className="flex flex-wrap gap-x-6 gap-y-3">
@@ -162,7 +162,7 @@ export function ContactForm() {
             ))}
             <div>
               <label htmlFor={`${id}-message`} className="mb-1.5 block font-extrabold">
-                {intent === "role" ? "Tell me about the role" : "What do you want to build?"}
+                {intent === "role" ? "Tell me about the role" : "How can I help your business?"}
               </label>
               <textarea
                 {...describe("message")}
@@ -173,7 +173,7 @@ export function ContactForm() {
             </div>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
               <button type="submit" className="btn" disabled={phase === "flying"}>
-                {phase === "flying" ? "Taking off…" : "Send the pigeon"}
+                {phase === "flying" ? "Preparing…" : "Send message"}
               </button>
               <p className="flex-[1_1_180px] text-base">Opens your email app with the message ready.</p>
             </div>

@@ -9,8 +9,8 @@ export function Footer() {
 
   return (
     <footer className="gutter overflow-x-clip bg-ink pt-20 pb-9 text-white">
-      <p className="display text-[clamp(3rem,11vw,11rem)] text-pistachio">
-        <Letters text="Let's make noise." />
+      <p className="display text-[clamp(2.4rem,10vw,10rem)] text-pistachio">
+        <Letters text="Let's build something lasting." />
       </p>
       <div className="mt-12 flex flex-wrap items-center justify-between gap-x-8 gap-y-2">
         <span>{siteConfig.name}</span>

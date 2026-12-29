@@ -4,13 +4,13 @@ import { Tilt } from "@/components/motion/tilt";
 import { ProjectModules } from "@/components/sections/project-modules";
 import { projects } from "@/lib/projects";
 
-const places = { Web: "On the web", Mobile: "on your phone" };
+const places = { Web: "Web platform", Mobile: "mobile app" };
 
 export function Work() {
   return (
     <section id="work">
       <h2 className="display gutter pt-14 pb-12 text-[clamp(2.6rem,9vw,8.5rem)]">
-        <Letters text="Fresh off the block" />
+        <Letters text="Selected work" />
       </h2>
       {projects.map((project, index) => (
         <div key={project.slug} className="contents">
@@ -32,7 +32,7 @@ export function Work() {
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
                   {project.live && (
                     <a href={project.live} className="btn">
-                      Open the live app
+                      Visit the live app
                     </a>
                   )}
                   <a href={project.repo} className={project.live ? "link" : "btn"}>

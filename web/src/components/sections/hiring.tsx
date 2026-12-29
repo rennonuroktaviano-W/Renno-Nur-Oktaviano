@@ -11,15 +11,15 @@ export function Hiring() {
     >
       <div className="grid min-w-0 flex-[1.5_1_320px] justify-items-start gap-6 pb-16">
         <h2 className="display text-[clamp(2.6rem,7vw,6.8rem)]">
-          <Letters text="First chat to working app." />
+          <Letters text="Ownership from start to finish." />
         </h2>
         <p className="max-w-[50ch] text-[21px] leading-snug font-semibold">
-          I like owning the whole journey: listening first, designing with care, and staying close
-          until it works for the people who use it. I use AI to move faster, and the decisions stay
-          mine.
+          I take responsibility for the full process: understanding the need, designing the
+          experience, and refining the product until it serves the people who use it. AI helps me
+          work faster, and every decision remains my own.
         </p>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-          <ContactLink intent="role">Contact me about a role</ContactLink>
+          <ContactLink intent="role">Discuss a role</ContactLink>
           {siteConfig.cv ? (
             <a href={siteConfig.cv} download className="link">
               Download CV

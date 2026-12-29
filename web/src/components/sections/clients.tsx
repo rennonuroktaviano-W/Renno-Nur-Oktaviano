@@ -3,24 +3,24 @@ import { Reveal } from "@/components/motion/reveal";
 
 const offers = [
   {
-    name: "On the web",
+    name: "Web platforms",
     color: "bg-orchid",
-    text: "Websites, dashboards, and checkouts your team can open in any browser.",
-    proof: "See Toko Madura",
+    text: "Company websites, dashboards, and checkout systems, accessible from any browser.",
+    proof: "View Toko Madura",
     href: "#toko-madura",
   },
   {
-    name: "On your phone",
+    name: "Mobile apps",
     color: "bg-pistachio",
-    text: "Apps for customers at home, crews in the field, and employees on the go.",
-    proof: "See RecyTrack",
+    text: "Applications for customers, field teams, and employees, wherever they work.",
+    proof: "View RecyTrack",
     href: "#recytrack",
   },
   {
-    name: "Behind the scenes",
+    name: "Secure operations",
     color: "bg-periwinkle",
-    text: "The part nobody sees: everyone gets the right access and works from the same numbers.",
-    proof: "See SILKA Finance",
+    text: "Everyone has the right level of access, and every department relies on the same figures.",
+    proof: "View SILKA Finance",
     href: "#silka",
   },
 ];
@@ -29,11 +29,11 @@ export function Clients() {
   return (
     <section id="clients" className="gutter overflow-x-clip bg-teal py-[clamp(72px,10vw,130px)]">
       <h2 className="display max-w-[12em] text-[clamp(2.6rem,7.6vw,7.4rem)]">
-        <Letters text="One system. Your whole crew on it." />
+        <Letters text="One system for your entire team." />
       </h2>
       <p className="mt-6 max-w-[46ch] text-[22px] leading-snug font-semibold">
-        Customers, cashiers, field staff, and admins each get their own screen, and it
-        all stays in sync. Nobody copies numbers by hand.
+        Customers, front-line staff, and management each have a workspace of their own, and every
+        workspace stays up to date. Your team spends less time on manual records.
       </p>
       <div className="mt-14 grid grid-cols-[repeat(auto-fit,minmax(min(100%,280px),1fr))] gap-5">
         {offers.map((offer, index) => (

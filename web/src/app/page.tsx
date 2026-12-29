@@ -18,7 +18,7 @@ export default function HomePage() {
         <Hero />
         <Ticker />
         <Work />
-        <Flock words={["Coo", "Flap", "Repeat"]} />
+        <Flock words={["Listen", "Design", "Deliver"]} />
         <Skills />
         <Clients />
         <Steps />
