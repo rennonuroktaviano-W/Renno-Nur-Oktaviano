@@ -692,3 +692,36 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Deployment
+
+**Ringkasan:** Website sudah online di https://rennonuroktaviano.vercel.app.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan alamat website dan cara deploy di README.
+
+#### UI Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [x] Deploy website ke Vercel dan menguji halaman, CV, dan pengalihan alamat lama.
+- [ ] Memasang kunci Resend di Vercel supaya formulir kontak terkirim langsung.
+
+**Commit terkait:**
+- Menghapus tulisan gambar layar yang belum tersedia (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

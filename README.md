@@ -2,6 +2,8 @@
 
 Website portofolio Renno Nur Oktaviano dengan konsep City Bird: satu halaman panjang berisi proyek, keahlian, layanan, dan kontak.
 
+Alamat: https://rennonuroktaviano.vercel.app
+
 ## Struktur
 
 ```text
