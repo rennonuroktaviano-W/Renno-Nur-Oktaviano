@@ -1,8 +1,7 @@
 "use client";
 
 import { createContext, useContext, useState, type ReactNode } from "react";
-
-export type Intent = "project" | "role";
+import type { Intent } from "@/lib/contact";
 
 type IntentState = { intent: Intent; setIntent: (intent: Intent) => void };
 

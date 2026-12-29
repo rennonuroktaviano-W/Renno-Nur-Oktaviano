@@ -11,6 +11,8 @@ npm run dev
 
 Buka http://localhost:3000. Untuk mengatur environment, salin `.env.example` menjadi `.env.local`.
 
+Formulir kontak mengirim email lewat [Resend](https://resend.com). Daftar memakai email yang sama dengan `email` di `src/lib/config.ts`, lalu isi `RESEND_API_KEY`. Tanpa kunci, formulir membuka aplikasi email pengunjung.
+
 ## Struktur `src/`
 
 - `app/`: halaman, layout, dan metadata SEO.

@@ -29,7 +29,7 @@ export function Contact() {
         </div>
       </div>
       <div className="min-w-0 flex-[1.2_1_320px] lg:pt-16">
-        <ContactForm />
+        <ContactForm direct={Boolean(process.env.RESEND_API_KEY)} />
       </div>
     </section>
   );

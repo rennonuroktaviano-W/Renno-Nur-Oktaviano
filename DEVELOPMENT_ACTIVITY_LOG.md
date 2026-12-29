@@ -527,3 +527,37 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Formulir kontak
+
+**Ringkasan:** Menyiapkan pengiriman pesan langsung ke email Renno. Pengiriman sungguhan menunggu kunci Resend.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan tampilan pesan terkirim dan pesan gagal.
+
+#### UI Update
+- [x] Mengembalikan merpati bersama suratnya saat pengiriman gagal.
+
+#### Logic Update
+- [x] Mencegah pesan yang sama terkirim dua kali.
+- [x] Menolak pesan dari bot dengan kolom jebakan.
+
+#### Backend Update
+- [x] Menambahkan pengiriman pesan di server dengan pemeriksaan ulang isian.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [x] Menghubungkan formulir ke layanan Resend dan mengujinya dengan layanan tiruan.
+- [ ] Menguji pengiriman ke email Renno dengan kunci asli.
+
+**Commit terkait:**
+- Membuat merpati terbang dan bergerak lebih hidup (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

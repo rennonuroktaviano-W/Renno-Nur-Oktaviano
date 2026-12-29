@@ -66,8 +66,9 @@ Alamat lama `/profil`, `/proyek`, dan `/kontak` dialihkan ke bagian yang sesuai.
 
 1. Pengunjung memilih proyek atau lowongan. Kolom perusahaan hanya muncul untuk lowongan.
 2. Isian diperiksa saat dikirim. Pesan kesalahan muncul di bawah kolomnya dan hilang saat diperbaiki.
-3. Aplikasi email pengunjung terbuka dengan pesan yang sudah terisi. Pengunjung sendiri yang menekan kirim.
-4. Jika aplikasi email tidak terbuka, pesan bisa disalin.
+3. Pesan dikirim langsung ke email Renno lewat Resend. Membalas email itu langsung menuju pengunjung.
+4. Jika gagal, isian tetap ada dan pengunjung bisa mencoba lagi, membuka aplikasi email, atau menyalin pesan.
+5. Jika `RESEND_API_KEY` belum diisi, aplikasi email pengunjung terbuka dengan pesan yang sudah terisi.
 
 ## 5. Data
 
@@ -137,6 +138,6 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 
 1. Pendidikan untuk CV.
 2. Gambar layar kelima proyek.
-3. Cara formulir mengirim pesan: sekarang lewat aplikasi email pengunjung. Pengiriman langsung membutuhkan layanan email.
+3. Kunci Resend untuk formulir kontak, di `.env.local` dan di hosting.
 4. Peran Renno, tahun, dan hasil nyata tiap proyek.
 5. Alamat domain.
