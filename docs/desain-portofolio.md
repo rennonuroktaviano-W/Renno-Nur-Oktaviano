@@ -48,7 +48,7 @@ flowchart TD
 | Work | Memahami tiap sistem | Lima panel yang menumpuk saat di-scroll, modul yang bisa dibuka, tautan |
 | Skills | Membuktikan keahlian | Pilih teknologi, lalu muncul proyek yang memakainya |
 | Clients | Meyakinkan pemilik usaha | Web, mobile, dan backend |
-| Steps | Menjelaskan cara kerja | Merpati berjalan melewati empat tahap mengikuti scroll |
+| Steps | Menjelaskan cara kerja | Merpati berjalan melewati empat tahap mengikuti scroll, lalu lepas landas di tahap Launch |
 | Experience | Membuktikan pengalaman kerja | Magang, kontrak freelance, dan HRIS Dignity |
 | Hiring | Meyakinkan perekrut | Profil dan CV |
 | Contact | Menerima pesan | Formulir proyek atau lowongan, email, tautan sosial |
@@ -113,9 +113,9 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 |---|---|
 | Judul | Huruf melompat masuk dan bergerak saat disentuh |
 | Hero | Kereta lewat, jendela berkedip, awan bergeser, matahari berputar, latar mengikuti kursor |
-| Merpati | Mengangguk, berkedip, melirik kursor, dan terbang saat diklik |
+| Merpati | Mendarat saat halaman dibuka, menoleh, melompat kecil, melambai saat disentuh kursor, dan berputar di langit saat diklik atau setiap 16 detik |
 | Kartu proyek | Adegan berbeda tiap proyek, dan kartu miring mengikuti kursor |
-| Antarbagian | Tiga pita warna dan merpati terbang yang mengikuti scroll |
+| Antarbagian | Tiga pita warna dengan merpati berformasi, berputar, dan berguling mengikuti scroll |
 | Tombol dan pilihan | Warna mengisi, memantul, dan mengecil saat ditekan |
 | Klik di mana saja | Bulu berhamburan |
 | Formulir | Kolom terangkat saat aktif, dan merpati terbang membawa surat |

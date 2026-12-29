@@ -31,7 +31,7 @@ export function Hiring() {
           )}
         </div>
       </div>
-      <Bird className="-mb-1 block w-full max-w-[460px] min-w-0 flex-[1_1_260px]" />
+      <Bird className="greet -mb-1 block w-full max-w-[460px] min-w-0 flex-[1_1_260px]" />
     </section>
   );
 }

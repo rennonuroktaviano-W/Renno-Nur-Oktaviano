@@ -104,10 +104,10 @@ export function ContactForm() {
     <div className="relative">
       <div
         aria-hidden="true"
-        className={`pointer-events-none absolute -top-[104px] right-4 z-10 w-[130px] sm:right-10 ${phase === "flying" ? "flying fly-away" : phase === "ready" ? "invisible" : ""}`}
+        className={`steady pointer-events-none absolute -top-[104px] right-4 z-10 w-[130px] sm:right-10 ${phase === "flying" ? "fly-away" : phase === "ready" ? "invisible" : ""}`}
       >
-        <Bird className="w-full" />
-        <svg viewBox="0 0 90 60" className="bob absolute top-[21%] left-[84%] w-[34%]">
+        <Bird pose={phase === "flying" ? "fly" : "stand"} className="w-full" />
+        <svg viewBox="0 0 90 60" className={`bob absolute w-[34%] ${phase === "flying" ? "top-[30%] left-[96%]" : "top-[21%] left-[84%]"}`}>
           <path fill="#fff" stroke="#2b0f3a" strokeWidth="4" d="M2 2h86v56H2z" />
           <path fill="none" stroke="#2b0f3a" strokeWidth="5" d="M2 2l43 32L88 2" />
         </svg>

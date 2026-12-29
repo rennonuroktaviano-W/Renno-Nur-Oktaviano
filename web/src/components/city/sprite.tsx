@@ -2,15 +2,17 @@
 export function Sprite() {
   return (
     <svg aria-hidden="true" width="0" height="0" className="sprite absolute">
-<symbol id="bird" viewBox="0 0 290 250">
-<g fill="none" stroke="#ff6d4d" strokeWidth="8" strokeLinecap="round">
-<path d="M128 200v40M112 242h34M160 200v40M144 242h34" />
+<symbol id="bird" viewBox="0 0 290 250" overflow="visible">
+<g className="hop">
+<g fill="none" stroke="#ff6d4d" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round">
+<g transform="translate(128 196)"><path className="leg-far" d="M0 0v46M-16 46h34" /></g>
+<g transform="translate(160 196)"><path className="leg-near" d="M0 0v46M-16 46h34" /></g>
 </g>
-<path fill="#565aa3" d="M12 158l66-36 20 52-78 12z" />
+<path className="tail" fill="#565aa3" d="M12 158l66-36 20 52-78 12z" />
 <path fill="#a9afe6" d="M58 150c10-58 72-76 114-56 38 18 52 58 34 90-18 34-88 40-118 14-20-16-32-30-30-48z" />
-<g className="bob">
+<g className="head">
 <path fill="#0b9a86" d="M146 104c18-14 24-34 28-54l54 10c-2 34 8 66-14 102-22 18-58-8-68-58z" />
-<path fill="#f59bdb" d="M156 124c22 14 46 14 68-2 0 18-4 30-10 40-20 14-46-4-58-38z" />
+<path className="chest" fill="#f59bdb" d="M156 124c22 14 46 14 68-2 0 18-4 30-10 40-20 14-46-4-58-38z" />
 <circle cx="202" cy="52" r="34" fill="#6e73c4" />
 <path fill="#2b0f3a" d="M230 42l36 14-35 14z" />
 <ellipse cx="234" cy="45" rx="9" ry="6" fill="#fff" />
@@ -23,6 +25,56 @@ export function Sprite() {
 <g className="wing">
 <path fill="#ccd0f7" d="M82 140c24-32 76-34 98-2 4 34-36 60-82 52-36-4-58-10-80-20 30-6 48-16 64-30z" />
 <path d="M112 124c10 24 6 46-8 64M138 118c14 26 8 50-6 70" fill="none" stroke="#2b0f3a" strokeWidth="9" />
+</g>
+</g>
+</symbol>
+<symbol id="bird-fly" viewBox="0 0 290 250" overflow="visible">
+<g className="glide">
+<g transform="translate(184 116)">
+<g className="flap">
+<path fill="#8f95d8" d="M26 6C22-30 6-62-20-84L-78-66C-74-36-66-12-54 10-30 24 8 22 26 6z" />
+<path d="M-66-16C-46-26-24-30 2-28M-72-42C-52-52-30-56-8-54" fill="none" stroke="#2b0f3a" strokeWidth="8" />
+<g transform="translate(-48 -76)">
+<g className="flap-tip">
+<path fill="#565aa3" d="M30-6C22-46-4-78-42-96L-46-76-62-76-58-56-74-52-66-34-80-26-28 12C-8 14 16 8 30-6z" />
+<path fill="#8f95d8" d="M30-6C24-34 8-56-14-70L-40-20-28 12C-8 14 16 8 30-6z" />
+</g>
+</g>
+</g>
+</g>
+<path fill="#565aa3" d="M92 132L10 104 0 122 8 128-6 140 8 148 2 164 18 168 98 162z" />
+<path d="M22 112l4 50" stroke="#2b0f3a" strokeWidth="8" />
+<path d="M126 168l-40 12M112 162l-38 8" stroke="#ff6d4d" strokeWidth="8" strokeLinecap="round" />
+<path fill="#a9afe6" d="M66 144C92 102 168 90 214 110 224 140 198 174 150 176 112 178 82 166 66 144z" />
+<path fill="#0b9a86" d="M180 104C198 98 208 88 214 74L264 92C258 124 240 154 206 166 186 152 176 128 180 104z" />
+<path fill="#f59bdb" d="M192 134C212 144 236 136 254 118 248 140 232 158 206 166 198 156 194 146 192 134z" />
+<path d="M190 100C204 118 226 124 250 116" fill="none" stroke="#ff6d4d" strokeWidth="17" strokeLinecap="round" />
+<g transform="translate(34 28)">
+<circle cx="202" cy="52" r="34" fill="#6e73c4" />
+<path fill="#2b0f3a" d="M230 42l36 14-35 14z" />
+<ellipse cx="234" cy="45" rx="9" ry="6" fill="#fff" />
+<circle cx="216" cy="44" r="11" fill="#ff6d4d" />
+<circle cx="216" cy="44" r="5.5" fill="#2b0f3a" style={{ transform: "translate(var(--ex, 0px), var(--ey, 0px))" }} />
+<circle className="lid" cx="216" cy="44" r="12" fill="#6e73c4" opacity="0" />
+<path d="M186 44c-4-36 22-42 36-28" fill="none" stroke="#fff" strokeWidth="8" strokeLinecap="round" />
+<rect x="174" y="38" width="21" height="32" rx="10" fill="#ff6d4d" />
+</g>
+<g transform="translate(164 122)">
+<g className="flap">
+<path fill="#ccd0f7" d="M26 6C22-30 6-62-20-84L-78-66C-74-36-66-12-54 10-30 24 8 22 26 6z" />
+<path d="M-66-16C-46-26-24-30 2-28M-72-42C-52-52-30-56-8-54" fill="none" stroke="#2b0f3a" strokeWidth="8" />
+<g transform="translate(-48 -76)">
+<g className="flap-tip">
+<path fill="#a9afe6" d="M30-6C22-46-4-78-42-96L-46-76-62-76-58-56-74-52-66-34-80-26-28 12C-8 14 16 8 30-6z" />
+<path fill="#ccd0f7" d="M30-6C24-34 8-56-14-70L-40-20-28 12C-8 14 16 8 30-6z" />
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(194 106)">
+<path className="scarf" fill="#ff6d4d" d="M8-8C-20-26-40 2-66-14-82-24-96-18-110-10L-104 8C-88 2-78 0-62 6-38 16-20-4 4 12z" />
+<path className="scarf scarf-late" fill="#e04a2c" d="M6 0C-16-6-34 22-58 12-72 6-82 12-94 20L-86 34C-74 28-66 26-52 30-30 36-14 14 6 16z" />
+</g>
 </g>
 </symbol>
 <symbol id="scene-swasana-pos" viewBox="0 0 400 300">

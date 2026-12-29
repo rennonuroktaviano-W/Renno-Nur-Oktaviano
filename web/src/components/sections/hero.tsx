@@ -1,40 +1,12 @@
 "use client";
 
 import { motion, useScroll, useTransform } from "motion/react";
-import { useEffect, useRef, useState } from "react";
-import { Bird } from "@/components/city/bird";
+import { useRef } from "react";
+import { RooftopBird } from "@/components/city/rooftop-bird";
 import { Letters } from "@/components/motion/letters";
 import { useMotionState } from "@/components/motion/motion-provider";
 import { usePauseOffscreen } from "@/hooks/use-pause-offscreen";
 import { siteConfig } from "@/lib/config";
-
-/** Merpati di atap. Terbang lalu kembali saat diklik. */
-function RooftopBird() {
-  const { calm } = useMotionState();
-  const [flight, setFlight] = useState<"" | "away" | "back">("");
-
-  useEffect(() => {
-    if (!flight) return;
-    const timer = window.setTimeout(
-      () => setFlight(flight === "away" ? "back" : ""),
-      flight === "away" ? 1500 : 1000,
-    );
-    return () => window.clearTimeout(timer);
-  }, [flight]);
-
-  return (
-    <button
-      type="button"
-      aria-label="Make the pigeon fly"
-      onClick={() => !calm && !flight && setFlight("away")}
-      className="absolute right-[max(7vw,14px)] bottom-[7.2%] z-10 w-[clamp(190px,25vw,350px)] cursor-pointer"
-    >
-      <span className={`block ${flight ? `flying fly-${flight}` : ""}`}>
-        <Bird className="block w-full" />
-      </span>
-    </button>
-  );
-}
 
 export function Hero() {
   const ref = useRef<HTMLElement>(null);

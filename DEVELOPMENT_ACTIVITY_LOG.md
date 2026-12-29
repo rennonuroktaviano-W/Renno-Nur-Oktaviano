@@ -492,3 +492,38 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Maskot merpati di seluruh halaman
+
+**Ringkasan:** Membuat merpati lebih hidup dengan pose terbang baru, manuver di udara, dan tingkah saat berdiri.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan pose terbang dengan dua sayap yang menekuk dan syal.
+- [x] Menambahkan penerbangan berputar di bagian pembuka dan pengalaman.
+
+#### UI Update
+- [x] Mengubah pita warna menjadi penerbangan berformasi, berputar, dan berguling.
+- [x] Membuat merpati berjalan, berbalik arah, dan lepas landas di bagian cara kerja.
+- [x] Menambahkan gerakan menoleh, melompat kecil, dan melambai.
+
+#### Logic Update
+- [x] Menghentikan penerbangan saat gerakan dimatikan pengunjung atau perangkatnya.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menambahkan ilustrasi bergerak pada kotak fitur proyek (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
