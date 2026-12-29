@@ -327,3 +327,36 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** CV bahasa Indonesia
+
+**Ringkasan:** Membuat CV versi bahasa Indonesia dengan isi yang sama dengan versi Inggris.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- [x] Menambahkan CV bahasa Indonesia beserta PDF di `docs/cv/`.
+
+#### UI Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Meringankan animasi yang tidak terlihat di layar (task sebelumnya)
+- Menambahkan pengalaman kerja PT Deswa di halaman utama (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
