@@ -4,13 +4,14 @@ const shade = "#b97b50";
 const hair = "#19111f";
 const shirt = "#f7f4ff";
 const fold = "#cdc5ea";
+const cable = "M196 140C200 176 214 196 206 220S178 246 184 270 214 296 222 316 268 346 288 322 304 300 304 262";
 
-/** Karakter Renno di balik tembok atap, memegang kopi yang beruap. Matanya mengikuti kursor. */
+/** Karakter Renno di balik tembok atap, memegang kopi yang beruap dan memakai headset berkabel. Matanya mengikuti kursor. */
 export function Renno({ className }: { className?: string }) {
   return (
     <svg
       role="img"
-      aria-label="Illustration of Renno holding a cup of coffee"
+      aria-label="Illustration of Renno wearing headphones and holding a cup of coffee"
       viewBox="0 0 280 290"
       className={`renno overflow-visible ${className ?? ""}`}
     >
@@ -29,6 +30,8 @@ export function Renno({ className }: { className?: string }) {
         <path d="M263 264v32" stroke={fold} strokeWidth="5" strokeLinecap="round" />
         <path className="jig" d="M270 272q12-4 18 2M270 281h19" fill="none" stroke={skin} strokeWidth="13" strokeLinecap="round" />
       </g>
+      <Cable />
+      <path d="M194 239q-5 7-8 12" stroke="#2b0f3a" strokeWidth="10" strokeLinecap="round" fill="none" />
       <g transform="translate(134 182)">
         <g className="person-head">
           <g transform="translate(-134 -182)">
@@ -55,28 +58,48 @@ export function Renno({ className }: { className?: string }) {
             <path d="M128 140q6 6 12 0" fill="none" stroke={shade} strokeWidth="4.5" strokeLinecap="round" />
             <path d="M120 151q7-3 12-1M148 151q-7-3-12-1" fill="none" stroke="#5b3a2a" strokeWidth="3.5" strokeLinecap="round" opacity=".4" />
             <path d="M118 156q16 14 32 0" fill="none" stroke="#6b3329" strokeWidth="4" strokeLinecap="round" />
+            {/* Headset */}
+            <g fill="none" strokeLinecap="round">
+              <path d="M67 112C46-10 222-10 201 112" stroke="#2b0f3a" strokeWidth="15" />
+              <path d="M67 112C46-10 222-10 201 112" stroke="#dcf27a" strokeWidth="10" />
+              <path d="M104 33Q134 15 164 33" stroke="#ff6d4d" strokeWidth="13" />
+              <path d="M196 148v11" stroke="#2b0f3a" strokeWidth="9" />
+            </g>
+            <path fill="#2b0f3a" d="M80 104q7 0 7 7v28q0 7-7 7t-7-7v-28q0-7 7-7zM188 104q7 0 7 7v28q0 7-7 7t-7-7v-28q0-7 7-7z" />
+            <rect x="53" y="98" width="26" height="54" rx="13" fill="#dcf27a" />
+            <rect x="189" y="98" width="26" height="54" rx="13" fill="#dcf27a" />
+            <g fill="#ff6d4d">
+              <rect className="beat" x="59" y="109" width="12" height="32" rx="6" />
+              <rect className="beat" x="197" y="109" width="12" height="32" rx="6" />
+            </g>
           </g>
         </g>
       </g>
-      <g>
-        <path d="M74 240c-8 24-16 42-26 46" fill="none" stroke={shirt} strokeWidth="38" strokeLinecap="round" />
-        <path d="M80 258c-3 12-7 22-13 30" fill="none" stroke={fold} strokeWidth="4" strokeLinecap="round" />
+      {/* Not musik dari headset */}
+      <g fill="#2b0f3a">
+        <path className="note" d="M232 92V62l22-6v29a8 7 0 1 1-5-6V67l-12 3v23a8 7 0 1 1-5-1z" />
+        <path className="note delay-2" d="M262 134v-30q12 3 13 15-4-6-8-6v22a8 7 0 1 1-5-1z" />
       </g>
-      {/* Tangan dengan gelas kopi */}
-      <g transform="translate(50 290)">
+      <g>
+        <path d="M76 240c-8 24-22 44-38 50" fill="none" stroke={shirt} strokeWidth="38" strokeLinecap="round" />
+        <path d="M82 256c-3 13-8 24-15 33" fill="none" stroke={fold} strokeWidth="4" strokeLinecap="round" />
+      </g>
+      {/* Tangan menggenggam gelas kopi: jari melingkar dari sisi luar, gagang di sisi badan. */}
+      <g transform="translate(25 290)">
         <g className="person-cup">
-          <g transform="translate(-50 -290)">
-            <path d="M50 222v30" stroke={tan} strokeWidth="23" />
-            <path fill={shirt} d="M29 246q20 7 40 0l-2 90h-38z" />
-            <path d="M29 246q20 7 40 0" fill="none" stroke={fold} strokeWidth="5" strokeLinecap="round" />
-            <ellipse cx="66" cy="208" rx="11" ry="21" fill={tan} />
-            <path d="M18 186h-4q-11 0-11 12t11 12h6" fill="none" stroke="#e4def5" strokeWidth="7" />
-            <path fill="#fff" d="M16 172h50l-4 44q-1 14-14 14h-14q-13 0-14-14z" />
-            <path fill="#dfd8f3" d="M54 172h12l-4 44q-1 14-14 14h-6q9-2 10-14z" />
-            <ellipse cx="41" cy="172" rx="25" ry="7" fill="#fff" />
-            <ellipse cx="41" cy="172.5" rx="20" ry="4.5" fill="#6b3a22" />
-            <path d="M69 194H48M70 204H45M69 214H46M66 223H49" stroke={skin} strokeWidth="9.5" strokeLinecap="round" />
-            <g transform="translate(-4 0)" fill="none" stroke="#fff" strokeWidth="7.5" strokeLinecap="round">
+          <g transform="translate(-25 -290)">
+            <path d="M56 186h6q12 0 12 13t-12 13h-8" fill="none" stroke="#e4def5" strokeWidth="7" />
+            <path fill="#fff" d="M8 174h50l-4 46q-1 14-14 14h-14q-13 0-14-14z" />
+            <path fill="#dfd8f3" d="M46 174h12l-4 46q-1 14-14 14h-6q9-2 10-14z" />
+            <ellipse cx="33" cy="174" rx="25" ry="7" fill="#fff" />
+            <ellipse cx="33" cy="174.5" rx="20" ry="4.5" fill="#6b3a22" />
+            <path fill={tan} d="M10 188C-2 188-7 197-6 208-5 222 8 232 13 256h25c-1-11 1-18 6-26l-20-34z" />
+            <path d="M4 194q18-4 35 1M1 205q20-3 41 1M3 216q20-2 38 1M9 227q14-2 27 0" fill="none" stroke={shade} strokeWidth="13" strokeLinecap="round" />
+            <path d="M4 193q18-4 35 1M1 204q20-3 41 1M3 215q20-2 38 1M9 226q14-2 27 0" fill="none" stroke={skin} strokeWidth="10.5" strokeLinecap="round" />
+            <path d="M39 193.5h2M42 204.5h2M41 215.5h2M36 225.5h1.5" stroke="#f0c39c" strokeWidth="5.5" strokeLinecap="round" />
+            <path fill={shirt} d="M4 250q21 7 42 0v90H6z" />
+            <path d="M4 250q21 7 42 0" fill="none" stroke={fold} strokeWidth="5" strokeLinecap="round" />
+            <g transform="translate(-16 2)" fill="none" stroke="#fff" strokeWidth="7.5" strokeLinecap="round">
               <path className="aroma" d="M30 158c-9-11 8-17 0-30s5-15 2-22" />
               <path className="aroma delay-1" d="M43 154c-9-12 9-19 0-33s6-17 1-27" />
               <path className="aroma delay-2" d="M56 158c-9-11 8-17 0-30s5-15 2-22" />
@@ -85,5 +108,29 @@ export function Renno({ className }: { className?: string }) {
         </g>
       </g>
     </svg>
+  );
+}
+
+/** Bagian kabel yang menjuntai di depan tembok lalu masuk ke laptop. Harus memakai posisi yang sama dengan Renno. */
+export function RennoCable({ className }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 280 290" className={`pointer-events-none overflow-visible ${className ?? ""}`}>
+      <clipPath id="cable-front">
+        <path d="M100 262h260v120H100z" />
+      </clipPath>
+      <g clipPath="url(#cable-front)">
+        <Cable />
+      </g>
+    </svg>
+  );
+}
+
+function Cable() {
+  return (
+    <g fill="none" strokeLinecap="round">
+      <path d={cable} stroke="#2b0f3a" strokeWidth="9" />
+      <path d={cable} stroke="#ff6d4d" strokeWidth="5.5" />
+      <path className="signal" d={cable} pathLength="100" stroke="#dcf27a" strokeWidth="5.5" strokeDasharray="5 45" opacity="0" />
+    </g>
   );
 }

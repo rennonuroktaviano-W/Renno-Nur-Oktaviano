@@ -627,3 +627,36 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Karakter Renno di bagian pembuka
+
+**Ringkasan:** Memperbaiki tangan yang memegang gelas dan menambahkan headset berkabel.
+
+#### Fixed
+- [x] Memperbaiki posisi tangan dan jari supaya benar-benar menggenggam gelas.
+
+#### Add
+- [x] Menambahkan headset dengan kabel yang menjuntai ke bawah sampai ke laptop.
+- [x] Menambahkan animasi not musik, denyut headset, dan aliran cahaya di kabel.
+
+#### UI Update
+- [x] Membuat kepala karakter mengangguk mengikuti irama.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Menggambar ulang karakter Renno dengan kopi beraroma (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

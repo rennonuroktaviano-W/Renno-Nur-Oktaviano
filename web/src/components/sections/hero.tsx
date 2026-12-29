@@ -2,7 +2,7 @@
 
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
-import { Renno } from "@/components/city/renno";
+import { Renno, RennoCable } from "@/components/city/renno";
 import { RooftopBird } from "@/components/city/rooftop-bird";
 import { Letters } from "@/components/motion/letters";
 import { useMotionState } from "@/components/motion/motion-provider";
@@ -15,6 +15,9 @@ const city = {
   preserveAspectRatio: "xMidYMax slice",
   className: "absolute bottom-0 -left-[2%] h-[66%] w-[104%] pointer-events-none",
 };
+
+const rennoPlace =
+  "absolute z-[2] right-[calc(var(--edge)+var(--unit)*35)] bottom-[calc(max(5.04vw,7.87%)-10px)] w-[calc(var(--unit)*18)]";
 
 export function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -92,12 +95,13 @@ export function Hero() {
         </div>
       </div>
 
-      <Renno className="absolute z-[2] right-[calc(var(--edge)+var(--unit)*35)] bottom-[calc(max(5.04vw,7.87%)-10px)] w-[calc(var(--unit)*18)]" />
+      <Renno className={rennoPlace} />
       {/* Tembok digambar di depan Renno. */}
       <svg aria-hidden="true" {...city} className={`${city.className} z-[2]`}>
         <path fill="#2b0f3a" d="M-30 470h1340v60H-30z" />
         <path fill="#4a2360" d="M-30 458h1340v18H-30z" />
       </svg>
+      <RennoCable className={rennoPlace} />
       <RooftopBird />
       <svg
         aria-hidden="true"
