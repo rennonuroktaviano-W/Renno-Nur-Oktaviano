@@ -20,7 +20,7 @@ function Lane({ word, index, progress }: LaneProps) {
         style={{ x: calm ? 0 : wordX }}
         className="display shrink-0 text-[clamp(5rem,20svh,12rem)] whitespace-nowrap"
       >
-        {Array.from({ length: 8 }, () => word).join(" ")}
+        {Array.from({ length: 12 }, () => word).join(" ")}
       </motion.span>
       <motion.div
         style={{ x: calm ? "60vw" : birdX }}
