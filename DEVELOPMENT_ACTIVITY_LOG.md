@@ -792,3 +792,35 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** SEO dan bagian pembuka
+
+**Ringkasan:** Menyiapkan website supaya mudah dikenali dan ditampilkan Google.
+
+#### Fixed
+- [x] Memperbaiki matahari di bagian pembuka yang terpotong di layar lebar.
+
+#### Add
+- [x] Menambahkan data terstruktur tentang Renno dan proyeknya, alamat canonical, dan gambar pratinjau tautan.
+
+#### UI Update
+- [x] Menambahkan "in Indonesia" pada kalimat perkenalan.
+
+#### Logic Update
+- [x] Memperjelas judul dan deskripsi untuk hasil pencarian.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [ ] Mendaftarkan website di Google Search Console.
+
+**Commit terkait:**
+- Menghapus tombol Pause motion dari footer (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

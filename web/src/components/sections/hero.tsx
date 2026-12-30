@@ -13,7 +13,7 @@ import { siteConfig } from "@/lib/config";
 const city = {
   viewBox: "0 0 1280 520",
   preserveAspectRatio: "xMidYMax slice",
-  className: "absolute bottom-0 -left-[2%] h-[66%] w-[104%] pointer-events-none",
+  className: "absolute bottom-0 -left-[2%] h-[66%] w-[104%] overflow-visible pointer-events-none",
 };
 
 const rennoPlace =
@@ -84,7 +84,7 @@ export function Hero() {
         </h1>
         <div className="pointer-events-auto mt-5 flex flex-wrap items-center gap-x-7 gap-y-4">
           <p className="max-w-[40ch] text-xl leading-snug font-bold">
-            I&apos;m {siteConfig.name}, a software engineer who turns daily operations into clear, dependable digital products.
+            I&apos;m {siteConfig.name}, a software engineer in Indonesia who turns daily operations into clear, dependable digital products.
           </p>
           <a href="#work" className="btn">
             View my work

@@ -19,6 +19,10 @@ Website berjalan di Vercel: https://renno-nur-oktaviano.vercel.app. Alamat situs
 
 Supaya formulir kontak terkirim langsung, isi `RESEND_API_KEY` di Environment Variables, lalu deploy ulang.
 
+## Pencarian Google
+
+Judul dan deskripsi hasil pencarian ada di `src/lib/config.ts`, data terstruktur di `src/lib/structured-data.ts`, dan gambar pratinjau tautan di `src/app/opengraph-image.png`.
+
 ## Struktur `src/`
 
 - `app/`: halaman, layout, dan metadata SEO.
