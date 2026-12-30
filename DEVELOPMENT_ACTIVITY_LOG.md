@@ -725,3 +725,38 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+## 30 Desember 2026
+
+### Project: Porto
+**Modul/Halaman:** Footer dan alamat situs
+
+**Ringkasan:** Mengubah footer menjadi stasiun subway dan memperbaiki alamat situs di sitemap.
+
+#### Fixed
+- [x] Memperbaiki alamat di sitemap dan robots yang masih menunjuk ke localhost saat online.
+
+#### Add
+- [x] Menambahkan stasiun subway dengan kereta yang membawa Renno dan merpati.
+
+#### UI Update
+- [x] Mengubah tautan media sosial, "Pause motion", dan "Back to the top" menjadi papan bergaya subway.
+- [x] Menambahkan keterangan fungsi pada tombol "Pause motion".
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [x] Mengganti alamat website di README ke akun Vercel pribadi.
+
+**Commit terkait:**
+- Menambahkan alamat website dan cara deploy (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

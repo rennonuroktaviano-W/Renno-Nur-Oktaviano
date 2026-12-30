@@ -312,10 +312,36 @@ body {
 .feather { animation: feather 0.8s ease-out forwards; }
 .fly-away { animation: fly-away 1.5s ease-in forwards; }
 
+/* Stasiun subway di footer */
+.station {
+  background-color: var(--color-lilac);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 34'%3E%3Cpath d='M0 .7h38M0 17.7h38M.7 0v17M19.7 17v17' stroke='%23cfbdf2' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-size: 3.8em 3.4em;
+}
+.platform {
+  border-top: 0.5em solid var(--color-ink);
+  background-image: radial-gradient(circle, #a9bf4a 0 0.28em, transparent 0.3em);
+  background-size: 1.2em 0.85em;
+}
+.beam {
+  background: linear-gradient(90deg, #dcf27acc, transparent);
+  clip-path: polygon(0 38%, 100% 0, 100% 100%, 0 62%);
+}
+.subway { animation: subway 15s linear infinite backwards; }
+/* Detail kecil penumpang dibuat diam supaya kereta tetap lancar di HP. */
+.subway .signal, .subway .beat, .subway .note { animation: none; }
+.sign { transform-origin: 50% 0; transition: transform 0.4s var(--spring), background-color 0.2s; }
+.sign:hover { background-color: var(--color-plum); transform: rotate(-1.5deg); }
+.sign:active { transform: scale(0.96); }
+.sign-arrow { transition: transform 0.35s var(--spring); }
+.sign:hover .sign-arrow { transform: translateY(-5px); }
+.line > span { transition: transform 0.35s var(--spring); }
+.line:hover > span { transform: rotate(-14deg) scale(1.15); }
+
 /* Berhenti selama tidak terlihat, lihat `use-pause-offscreen.ts`. */
 .person-head, .person-cup, .aroma, .beat, .signal, .note, .head, .chest, .tail, .hop, .leg-far, .leg-near, .flap, .flap-tip, .glide, .scarf,
 .bob, .lid, .wing, .twinkle, .twinkle-late, .train, .clouds, .spin, .steam, .rock, .road, .jig,
-.pin, .print, .grow, .coin, .wave, .typing, .marquee {
+.pin, .print, .grow, .coin, .wave, .typing, .marquee, .subway {
   animation-play-state: var(--play, running);
 }
 
@@ -324,6 +350,12 @@ body {
   --play: paused;
 }
 
+@keyframes subway {
+  0% { transform: translateX(-100vw); animation-timing-function: cubic-bezier(0.12, 0.7, 0.3, 1); }
+  24%, 74% { transform: none; }
+  74% { animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5); }
+  96%, 100% { transform: translateX(calc(100% + 5vw)); }
+}
 @keyframes letter-in { from { transform: translateY(0.8em) rotate(22deg) scale(0.3); opacity: 0; } }
 @keyframes bob { 50% { transform: translate(5px, 3px); } }
 @keyframes blink { 0%, 93%, 100% { opacity: 0; } 94%, 98% { opacity: 1; } }

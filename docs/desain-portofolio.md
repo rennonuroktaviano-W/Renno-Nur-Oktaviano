@@ -86,7 +86,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 | Layar pendek atau kecil | Panel proyek tidak menumpuk agar semua isi terbaca |
 | Salin email ditolak browser | Teks meminta pengunjung menyalin manual |
 | Pengurangan gerakan aktif | Semua animasi mati dan semua isi langsung tampil |
-| Pengunjung terganggu gerakan | Tombol "Pause motion" di bagian bawah menghentikan animasi |
+| Pengunjung terganggu gerakan | Tombol "Pause motion" di footer menghentikan animasi, dengan gambar lampu penyeberangan |
 | Pengguna keyboard atau pembaca layar | Semua kontrol berupa tombol atau tautan asli, dan gambar hiasan disembunyikan dari pembaca layar |
 
 ## 7. Identitas visual
@@ -114,6 +114,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 |---|---|
 | Judul | Huruf melompat masuk dan bergerak saat disentuh |
 | Hero | Kereta lewat, jendela berkedip, awan bergeser, matahari berputar, latar mengikuti kursor |
+| Footer | Stasiun subway bawah tanah: kereta datang membawa Renno dan merpati, berhenti, lalu berangkat |
 | Karakter Renno | Berdiri di kiri laptop menggenggam kopi beruap, memakai headset yang kabelnya menjuntai di depan tembok sampai ke laptop, mengangguk mengikuti irama, berkedip, melirik kursor, dan mengangkat gelas saat disentuh kursor |
 | Merpati | Mendarat saat halaman dibuka, menoleh, melompat kecil, melambai saat disentuh kursor, dan berputar di langit saat diklik atau setiap 16 detik |
 | Kartu proyek | Adegan berbeda tiap proyek, dan kartu miring mengikuti kursor |

@@ -15,13 +15,9 @@ Formulir kontak mengirim email lewat [Resend](https://resend.com). Daftar memaka
 
 ## Deploy
 
-Website berjalan di Vercel, proyek `rennonuroktaviano`. Isi `NEXT_PUBLIC_SITE_URL` dan `RESEND_API_KEY` di Environment Variables, lalu jalankan dari folder `web/`:
+Website berjalan di Vercel: https://renno-nur-oktaviano.vercel.app. Alamat situs terisi otomatis dari Vercel.
 
-```bash
-vercel deploy --prod
-```
-
-Perubahan environment baru berlaku setelah deploy ulang.
+Supaya formulir kontak terkirim langsung, isi `RESEND_API_KEY` di Environment Variables, lalu deploy ulang.
 
 ## Struktur `src/`
 
