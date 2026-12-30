@@ -760,3 +760,35 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** Footer
+
+**Ringkasan:** Menghapus tombol "Pause motion" supaya semua animasi selalu aktif.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- Tidak ada perubahan pada bagian ini.
+
+#### UI Update
+- [x] Menghapus tombol "Pause motion" dan merapikan susunan footer.
+
+#### Logic Update
+- [x] Menghapus kode penghenti animasi. Pengaturan pengurangan gerakan di perangkat pengunjung tetap dihormati.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- Tidak ada perubahan pada bagian ini.
+
+**Commit terkait:**
+- Mengubah footer menjadi stasiun subway dan memperbaiki alamat situs (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---

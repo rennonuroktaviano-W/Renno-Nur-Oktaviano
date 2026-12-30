@@ -450,16 +450,6 @@ body {
   100% { transform: translate(70vw, -560px) rotate(-22deg) scale(0.6); }
 }
 
-/* Tombol "Pause motion" */
-[data-still] *,
-[data-still] *::before {
-  animation-play-state: paused !important;
-}
-/* Teks yang baru dibuka tetap harus langsung terbaca. */
-[data-still] .module-text {
-  animation: none;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

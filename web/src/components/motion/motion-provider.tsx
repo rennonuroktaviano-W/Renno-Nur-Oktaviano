@@ -4,29 +4,23 @@ import {
   createContext,
   useContext,
   useEffect,
-  useState,
   type ReactNode,
 } from "react";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
 
 type MotionState = {
-  /** Benar jika gerakan dihentikan pengunjung atau pengaturan perangkatnya. */
+  /** Benar jika pengaturan perangkat pengunjung meminta gerakan dikurangi. */
   calm: boolean;
-  still: boolean;
-  toggle: () => void;
 };
 
 const MotionContext = createContext<MotionState>({
   calm: false,
-  still: false,
-  toggle: () => {},
 });
 
 export const useMotionState = () => useContext(MotionContext);
 
 export function MotionProvider({ children }: { children: ReactNode }) {
-  const [still, setStill] = useState(false);
-  const calm = useReducedMotion() || still;
+  const calm = useReducedMotion();
 
   // Mata merpati dan latar kota mengikuti kursor lewat variabel CSS.
   useEffect(() => {
@@ -43,9 +37,5 @@ export function MotionProvider({ children }: { children: ReactNode }) {
     return () => window.removeEventListener("pointermove", look);
   }, [calm]);
 
-  return (
-    <MotionContext value={{ calm, still, toggle: () => setStill(!still) }}>
-      <div data-still={still || undefined}>{children}</div>
-    </MotionContext>
-  );
+  return <MotionContext value={{ calm }}>{children}</MotionContext>;
 }

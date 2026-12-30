@@ -86,7 +86,7 @@ Pengalaman kerja ada di `web/src/lib/experience.ts` dan harus sama dengan CV di 
 | Layar pendek atau kecil | Panel proyek tidak menumpuk agar semua isi terbaca |
 | Salin email ditolak browser | Teks meminta pengunjung menyalin manual |
 | Pengurangan gerakan aktif | Semua animasi mati dan semua isi langsung tampil |
-| Pengunjung terganggu gerakan | Tombol "Pause motion" di footer menghentikan animasi, dengan gambar lampu penyeberangan |
+| Pengunjung terganggu gerakan | Animasi mati otomatis jika perangkatnya diatur untuk mengurangi gerakan |
 | Pengguna keyboard atau pembaca layar | Semua kontrol berupa tombol atau tautan asli, dan gambar hiasan disembunyikan dari pembaca layar |
 
 ## 7. Identitas visual
