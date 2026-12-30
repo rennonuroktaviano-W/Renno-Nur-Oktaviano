@@ -30,6 +30,8 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
   },
   twitter: { card: "summary_large_image" },
+  // Bukti kepemilikan untuk Google Search Console. Jangan dihapus.
+  verification: { google: "wsd1NCrxaFOzLZvf0aqRuz8hz9eCIIadJxv3dCnXZxk" },
 };
 
 export const viewport: Viewport = { themeColor: "#f59bdb" };

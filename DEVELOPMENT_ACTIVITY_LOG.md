@@ -824,3 +824,36 @@
 - Commit task ini dicatat pada pembaruan log berikutnya.
 
 ---
+
+### Project: Porto
+**Modul/Halaman:** SEO
+
+**Ringkasan:** Memasang kode verifikasi Google Search Console.
+
+#### Fixed
+- Tidak ada perubahan pada bagian ini.
+
+#### Add
+- Tidak ada perubahan pada bagian ini.
+
+#### UI Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Logic Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Backend Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Database Update
+- Tidak ada perubahan pada bagian ini.
+
+#### Integration Update
+- [x] Memasang kode verifikasi Google Search Console.
+- [ ] Menyelesaikan verifikasi dan mengirim sitemap di Search Console.
+
+**Commit terkait:**
+- Menyiapkan website supaya mudah ditemukan di Google (task sebelumnya)
+- Commit task ini dicatat pada pembaruan log berikutnya.
+
+---
